@@ -74,6 +74,8 @@ DOMAIN-SUFFIX,heaven-burns-red-assets.akamaized.net
 
 #BangDream_JP
 DOMAIN,content.garupa.jp
+##BangDream_ON
+DOMAIN,static.bang-dream-on.jp
 
 #wuthering_wave
 DOMAIN,cdn-huoshan-hw-mc.aki-game.net

@@ -2,5 +2,10 @@
 DOMAIN-SUFFIX,garupa.jp
 DOMAIN,api.garupa.jp
 
+#OurNotes
+DOMAIN-SUFFIX,bang-dream-on.jp
+DOMAIN,api.bang-dream-on.jp
+
 #DL
 #DOMAIN,content.garupa.jp
+#DOMAIN,static.bang-dream-on.jp

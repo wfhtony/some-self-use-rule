@@ -9,3 +9,15 @@ DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 #SIE
 DOMAIN-SUFFIX,sie.com
 DOMAIN-SUFFIX,sonyinteractive.com
+
+#gran-turismo
+DOMAIN-SUFFIX,gran-turismo.com
+DOMAIN-SUFFIX,polyphony.co.jp
+# api.gt7.game.gran-turismo.com       遊戲 API
+# asset.gt7.game.gran-turismo.com     資源 CDN (CloudFront)
+# channel.gt7.game.gran-turismo.com   公告／頻道
+# web-api.gt7.game.gran-turismo.com   Web / Companion API
+# static.gt7.game.gran-turismo.com    靜態內容 CDN
+# ugc.gt7.game.gran-turismo.com       UGC（塗裝／照片）CDN
+# api.gtl.game.gran-turismo.com       GTL API
+# asset.gtl.game.gran-turismo.com     GTL 資源 CDN

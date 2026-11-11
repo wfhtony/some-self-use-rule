@@ -18,20 +18,20 @@ DOMAIN-SUFFIX,abematv.akamaized.net
 #AsobiStage
 # 直播 CDN（每個 channel 可能不同 distribution）
 # ch03
-DOMAIN,d2m942n4peb2cb.cloudfront.net
+#DOMAIN,d2m942n4peb2cb.cloudfront.net
 # ch04
-DOMAIN,d1hio406y524vr.cloudfront.net
+#DOMAIN,d1hio406y524vr.cloudfront.net
 # archive HLS/DASH
-DOMAIN,dce1j8lyafk9e.cloudfront.net
+#DOMAIN,dce1j8lyafk9e.cloudfront.net
 # 海報 / 縮圖
-DOMAIN,d1itrq3ipc8cvt.cloudfront.net
+#DOMAIN,d1itrq3ipc8cvt.cloudfront.net
 
 # Zaiko
 # 一般場次／archive HLS
-DOMAIN,d6rahdpjywhoa.cloudfront.net
+#DOMAIN,d6rahdpjywhoa.cloudfront.net
 # JWT playback_url
-DOMAIN,d2y3mlel7uksux.cloudfront.net
+#DOMAIN,d2y3mlel7uksux.cloudfront.net
 # tokengenerate
-DOMAIN,d3g941pfvqtpvn.cloudfront.net
+#DOMAIN,d3g941pfvqtpvn.cloudfront.net
 # 播放器狀態 WebSocket（AWS API Gateway）
 DOMAIN,yi3q1fxvr7.execute-api.ap-northeast-1.amazonaws.com

@@ -1,5 +1,6 @@
 # https://raw.githubusercontent.com/seiry/PCDNFilter-clash/refs/heads/main/pcdn.yaml
 
+# --- DOMAIN-SUFFIX ---
 DOMAIN-SUFFIX,gjfzpt.cn
 DOMAIN-SUFFIX,szbdyd.com
 DOMAIN-SUFFIX,bsccdn.net
@@ -18,18 +19,23 @@ DOMAIN-SUFFIX,mcdn.bilivideo.cn
 DOMAIN-SUFFIX,tpa-hcdn.iqiyi.com
 DOMAIN-SUFFIX,pcdn.xmcdn.com
 DOMAIN-SUFFIX,pcdn.yximgs.com
-DOMAIN-SUFFIX,dyp2p-ali.douyucdn.cn
-DOMAIN-SUFFIX,dyp2p-hw.douyucdn.cn
-DOMAIN-SUFFIX,p2p-ali.douyucdn.cn
-DOMAIN-SUFFIX,p2p.qq.com
-DOMAIN-SUFFIX,p2pchunk-hw.douyucdn.cn
-DOMAIN-SUFFIX,p2pchunk-table.douyucdn.cn
-DOMAIN-SUFFIX,p2pchunk-ws.douyucdn.cn
-DOMAIN-SUFFIX,p2perrorlog.douyucdn.cn
-DOMAIN-SUFFIX,p2plive-ali.douyucdn.cn
-DOMAIN-SUFFIX,p2plive-ws.douyucdn.cn
-DOMAIN-SUFFIX,p2plog.douyucdn.cn
-DOMAIN-SUFFIX,p2ptun.qq.com
-DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com
-DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com
-DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn
+
+# --- DOMAIN-REGEX（需 Clash.Meta；成本較高，置於最後）---
+DOMAIN-REGEX,^.*pcdn.*biliapi\.net$
+DOMAIN-REGEX,^.*pcdn.*youku\.com$
+DOMAIN-REGEX,^.*p2p.*douyucdn\.cn$
+DOMAIN-REGEX,^.*p2p.*qq\.com$
+
+#bilibili_pcdn
+DOMAIN-SUFFIX,mcdn.bilivideo.com
+DOMAIN,ks-sh-tracker-02.biliapi.net
+IP-CIDR,81.69.192.254/32,no-resolve
+IP-CIDR,159.75.113.64/32,no-resolve
+IP-CIDR,82.156.104.30/32,no-resolve
+IP-CIDR,139.155.176.138/32,no-resolve
+IP-CIDR,42.192.67.56/32,no-resolve
+IP-CIDR,159.75.138.193/32,no-resolve
+IP-CIDR,82.156.104.41/32,no-resolve
+IP-CIDR,139.155.7.96/32,no-resolve
+IP-CIDR,2402:4e00:1401:cd03:0:9824:892b:3332/128,no-resolve
+IP-CIDR,2402:4e00:1401:cd03:0:9824:888e:36c2/128,no-resolve
