@@ -1,0 +1,22 @@
+# Microsoft Copilot (Web / App / M365 / Edge Sidebar)
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilotstudio.microsoft.com
+DOMAIN-SUFFIX,copilot.ai
+DOMAIN-SUFFIX,sydney.bing.com
+DOMAIN-SUFFIX,edgeservices.bing.com
+DOMAIN,copilot.bing.com
+
+# Microsoft AI / Designer / Azure AI
+DOMAIN-SUFFIX,microsoft.ai
+DOMAIN-SUFFIX,mai.ai
+DOMAIN-SUFFIX,designer.microsoft.com
+DOMAIN-SUFFIX,create.microsoft.com
+DOMAIN-SUFFIX,ai.azure.com
+DOMAIN-SUFFIX,openai.azure.com
+
+# GitHub Copilot
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN,copilot.github.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,origin-tracker.githubusercontent.com

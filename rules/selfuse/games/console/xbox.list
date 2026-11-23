@@ -1,0 +1,31 @@
+# Xbox / Game Pass
+DOMAIN-SUFFIX,xbox.com
+DOMAIN-SUFFIX,xbox.org
+DOMAIN-SUFFIX,xbox.eu
+DOMAIN-SUFFIX,xboxab.com
+DOMAIN-SUFFIX,xboxab.net
+DOMAIN-SUFFIX,xboxlive.com
+DOMAIN-SUFFIX,xboxlive.cn
+DOMAIN-SUFFIX,xboxservice.com
+DOMAIN-SUFFIX,xboxservices.com
+DOMAIN-SUFFIX,xboxgamestudios.com
+DOMAIN-SUFFIX,xboxplayanywhere.com
+DOMAIN-SUFFIX,xboxstudios.com
+DOMAIN-SUFFIX,xbx.lv
+DOMAIN-SUFFIX,gamepass.com
+DOMAIN-SUFFIX,msgamestudios.com
+
+# First-Party Studios (Minecraft / Bethesda / Forza / Halo / Ori)
+DOMAIN-SUFFIX,minecraft.net
+DOMAIN-SUFFIX,minecraftservices.com
+DOMAIN-SUFFIX,mojang.com
+DOMAIN-SUFFIX,beth.games
+DOMAIN-SUFFIX,bethesda.net
+DOMAIN-SUFFIX,bethsoft.com
+DOMAIN-SUFFIX,forzamotorsport.net
+DOMAIN-SUFFIX,forzaracingchampionship.com
+DOMAIN-SUFFIX,forzarc.com
+DOMAIN-SUFFIX,halowaypoint.com
+DOMAIN-SUFFIX,orithegame.com
+DOMAIN-SUFFIX,tellmewhygame.com
+DOMAIN-SUFFIX,callersbane.com
