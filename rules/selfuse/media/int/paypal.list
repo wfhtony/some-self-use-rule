@@ -1,4 +1,55 @@
-USER-AGENT,PayPal*
-DOMAIN-KEYWORD,paypal
+# PayPal & Subsidiaries
+# PayPal Core & Regional
 DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,paypalobjects.com
+DOMAIN-SUFFIX,paypal.me
+DOMAIN-SUFFIX,pypl.com
+DOMAIN-SUFFIX,paypal-mktg.com
+DOMAIN-SUFFIX,paypal-communication.com
+DOMAIN-SUFFIX,paypalcorp.com
+DOMAIN-SUFFIX,paypalcredit.com
+DOMAIN-SUFFIX,paypalgivingfund.org
+DOMAIN-SUFFIX,paypalcommunity.com
+DOMAIN-SUFFIX,paypal.com.hk
+DOMAIN-SUFFIX,paypal.com.sg
+DOMAIN-SUFFIX,paypal.jp
+DOMAIN-SUFFIX,paypal.ca
+DOMAIN-SUFFIX,paypal.com.cn
+DOMAIN-SUFFIX,paypal.hk
+DOMAIN-SUFFIX,paypal.co.uk
+DOMAIN-SUFFIX,paypal.de
+DOMAIN-SUFFIX,paypal.fr
+DOMAIN-SUFFIX,paypal.us
+
+# Braintree
+DOMAIN-SUFFIX,braintreegateway.com
+DOMAIN-SUFFIX,braintreepayments.com
+DOMAIN-SUFFIX,braintree-api.com
+DOMAIN-SUFFIX,braintreegateway.net
+DOMAIN-SUFFIX,braintree.com
+
+# Venmo
+DOMAIN-SUFFIX,venmo.com
+DOMAIN-SUFFIX,venmo-touch.com
+
+# Xoom
+DOMAIN-SUFFIX,xoom.com
+DOMAIN-SUFFIX,s-xoom.com
+
+# PayPal Honey
+DOMAIN-SUFFIX,joinhoney.com
+DOMAIN-SUFFIX,honey.io
+
+# Hyperwallet
+DOMAIN-SUFFIX,hyperwallet.com
+DOMAIN-SUFFIX,paylution.com
+
+# Zettle / iZettle
+DOMAIN-SUFFIX,zettle.com
+DOMAIN-SUFFIX,izettle.com
+
+# Paidy
+DOMAIN-SUFFIX,paidy.com
+
+# Simility
+DOMAIN-SUFFIX,simility.com

@@ -1,7 +1,23 @@
-DOMAIN-KEYWORD,qobuz
+# Qobuz
+# Note: download.qobuz.com and download-v2.qobuz.com are covered by qobuz.com
+# and blocked by GFW, so they must NOT be moved into qobuz_dl.list.
 DOMAIN-SUFFIX,qobuz.com
-#DOMAIN-SUFFIX,streaming-qobuz-sec.akamaized.net
-
-#DL
-DOMAIN-SUFFIX,download.qobuz.com
-DOMAIN-SUFFIX,download-v2.qobuz.com
+DOMAIN-SUFFIX,static-qobuz.com
+DOMAIN-SUFFIX,qobuz.fr
+DOMAIN-SUFFIX,qobuz.eu
+DOMAIN-SUFFIX,qobuz.jp
+DOMAIN-SUFFIX,qobuz.hk
+DOMAIN-SUFFIX,qobuz.us
+DOMAIN-SUFFIX,qobuz.ca
+DOMAIN-SUFFIX,qobuz.co.uk
+DOMAIN-SUFFIX,qobuz.de
+DOMAIN-SUFFIX,qobuz.ch
+DOMAIN-SUFFIX,qobuz.nl
+DOMAIN-SUFFIX,qobuz.be
+DOMAIN-SUFFIX,qobuz.it
+DOMAIN-SUFFIX,qobuz.es
+DOMAIN-SUFFIX,qobuz.at
+DOMAIN-SUFFIX,qobuz.se
+DOMAIN-SUFFIX,qobuz.fi
+DOMAIN-SUFFIX,qobuz.net
+DOMAIN-SUFFIX,qobuz.org

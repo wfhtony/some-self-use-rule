@@ -1,4 +1,6 @@
-DOMAIN-KEYWORD,crunchyroll
-USER-AGENT,crunchyroll*
+# Crunchyroll
 DOMAIN-SUFFIX,crunchyroll.com
+DOMAIN-SUFFIX,crunchyrollsvc.com
+DOMAIN-SUFFIX,vrv.co
+DOMAIN-SUFFIX,funimation.com
 DOMAIN,crfeaturesbiz.wpcomstaging.com
