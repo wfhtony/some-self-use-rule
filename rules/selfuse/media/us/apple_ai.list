@@ -1,11 +1,19 @@
+# Apple Intelligence / Siri AI / Private Cloud Compute (PCC)
+# ref: https://support.apple.com/en-us/101555
 # ref: https://github.com/Accademia/Additional_Rule_For_Clash/tree/main/AppleAI
 
-DOMAIN-SUFFIX,smoot.apple.com
+# Siri & Apple Intelligence Backend / Search / Visual Intelligence
 DOMAIN,guzzoni.apple.com
-DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN,apple-relay.mask.apple-dns.net
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN-SUFFIX,siri.apple.com
 
-DOMAIN,apple-relay.fastly-edge.com
-DOMAIN,apple-relay.apple.com
-DOMAIN,apple-relay.cloudflare.com
-DOMAIN,cp4.cloudflare.com
+# Region / Geo Check & iCloud Gateway
+DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN,gateway.icloud.com
+
+# Private Cloud Compute (PCC) & Apple Intelligence Extensions Relay
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,cp4.cloudflare.com
+DOMAIN,apple-relay.mask.apple-dns.net

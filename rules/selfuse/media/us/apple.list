@@ -6,27 +6,35 @@
 # Apple 軟體產品使用的 TCP 和 UDP 埠
 # https://support.apple.com/zh-tw/103229
 
-DOMAIN,www.apple.com
 DOMAIN,apple.comscoreresearch.com
-DOMAIN,xp.apple.com
 DOMAIN-SUFFIX,aaplimg.com
-DOMAIN-SUFFIX,akadns.net
+DOMAIN-SUFFIX,apple
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,apple-livephotoskit.com
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple.co
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.news
 DOMAIN-SUFFIX,appstore.com
 DOMAIN-SUFFIX,appsto.re
+DOMAIN-SUFFIX,apzones.com
 DOMAIN-SUFFIX,cdn-apple.com
-DOMAIN-SUFFIX,crashlytics.com
-DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,icloud-sandbox.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,itunes.com
-DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,mac.com
 DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,shazam.com
+
+# Akamai DNS for Apple
+DOMAIN-SUFFIX,apple.com.akadns.net
+DOMAIN-SUFFIX,icloud.com.akadns.net
+DOMAIN-SUFFIX,itunes.com.akadns.net
+DOMAIN-SUFFIX,aaplimg.com.akadns.net
+
+# IPv4
 IP-CIDR,17.0.0.0/8,no-resolve
 IP-CIDR,63.92.224.0/19,no-resolve
 IP-CIDR,65.199.22.0/23,no-resolve
@@ -38,11 +46,12 @@ IP-CIDR,192.35.50.0/24,no-resolve
 IP-CIDR,198.183.17.0/24,no-resolve
 IP-CIDR,205.180.175.0/24,no-resolve
 
-#Music
-DOMAIN,music.apple.com
-DOMAIN,buy.music.apple.com
+# IPv6
+IP-CIDR6,2620:149::/32,no-resolve
+IP-CIDR6,2a01:b740::/32,no-resolve
+
+# Music
 DOMAIN,apple.songshift.com
-DOMAIN,mediaservices.cdn-apple.com
 DOMAIN-SUFFIX,applemusic.com
 DOMAIN-SUFFIX,applemusic.berlin
 DOMAIN-SUFFIX,applemusic.co
@@ -53,15 +62,3 @@ DOMAIN-SUFFIX,applemusicconnect.com
 DOMAIN-SUFFIX,applemusicfestival.com
 DOMAIN-SUFFIX,musickit.net
 DOMAIN-SUFFIX,wwwapplemusic.com
-
-# Apple_Music(user)
-DOMAIN,blobstore.apple.com
-
-# App_Store(web)
-DOMAIN,apps.apple.com
-
-# Noti_push
-DOMAIN,push.apple.com
-DOMAIN,gateway.push.apple.com
-DOMAIN,api.push.apple.com
-DOMAIN,sandbox.push.apple.com
