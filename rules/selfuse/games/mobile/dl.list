@@ -32,6 +32,12 @@ DOMAIN,shadowverse-wb.akamaized.net
 #umamusume_en (akamai)
 DOMAIN,assets-umamusume-en.akamaized.net
 
+#umamusume_tw
+##anycast
+DOMAIN-SUFFIX,l11-prod-patch-uma.komoejoy.com
+##kaopucloud
+DOMAIN-SUFFIX,l16-prod-patch-uma.komoejoy.com
+
 #bluearchive_int (akamai)
 DOMAIN,ba.dn.nexoncdn.co.kr
 
