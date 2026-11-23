@@ -1,5 +1,36 @@
+# Core / CDN / Assets
 DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,cloudflare.net
 DOMAIN-SUFFIX,cloudflarestatus.com
+DOMAIN-SUFFIX,cdnjs.com
+DOMAIN-SUFFIX,cloudflareok.com
+DOMAIN-SUFFIX,cloudflarebolt.com
+DOMAIN-SUFFIX,cloudflareresearch.com
+DOMAIN-SUFFIX,cloudflare-quic.com
+DOMAIN-SUFFIX,cloudflare-ech.com
+DOMAIN-SUFFIX,cloudflare-esni.com
+DOMAIN-SUFFIX,cloudflare.tv
+DOMAIN-SUFFIX,pacloudflare.com
+DOMAIN-SUFFIX,cfdata.org
+DOMAIN-SUFFIX,every1dns.net
+DOMAIN-SUFFIX,one.one
 
-DOMAIN,dash.cloudflare.com
-DOMAIN,one.dash.cloudflare.com
+# Pages / Workers / R2 / Stream / Images / Web3
+DOMAIN-SUFFIX,pages.dev
+DOMAIN-SUFFIX,workers.dev
+DOMAIN-SUFFIX,r2.dev
+DOMAIN-SUFFIX,cloudflarestorage.com
+DOMAIN-SUFFIX,cloudflarestream.com
+DOMAIN-SUFFIX,videodelivery.net
+DOMAIN-SUFFIX,imagedelivery.net
+DOMAIN-SUFFIX,cloudflare-ipfs.com
+DOMAIN-SUFFIX,cf-ipfs.com
+DOMAIN-SUFFIX,cloudflare-eth.com
+DOMAIN-SUFFIX,cloudflarepreview.com
+
+# WARP / Zero Trust
+DOMAIN-SUFFIX,cloudflareclient.com
+DOMAIN-SUFFIX,cloudflarewarp.com
+DOMAIN-SUFFIX,warp.plus
+DOMAIN-SUFFIX,cloudflaregateway.com
+DOMAIN-SUFFIX,cloudflarezero.com

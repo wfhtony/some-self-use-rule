@@ -1,0 +1,14 @@
+# ref: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Twitch.list
+DOMAIN-SUFFIX,twitch.tv
+DOMAIN-SUFFIX,twitch.com
+DOMAIN-SUFFIX,ext-twitch.tv
+DOMAIN-SUFFIX,twitchcdn.net
+DOMAIN-SUFFIX,twitchsvc.net
+DOMAIN-SUFFIX,jtvnw.net
+DOMAIN-SUFFIX,ttvnw.net
+DOMAIN-SUFFIX,live-video.net
+DOMAIN-SUFFIX,twitch-ext.rootonline.de
+DOMAIN-SUFFIX,twitch.a2z.com
+DOMAIN-SUFFIX,twitchapp.net
+DOMAIN-SUFFIX,twitchapps.com
+DOMAIN-SUFFIX,twitchcon.com

@@ -1,7 +1,7 @@
 # ref: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Amazon.list
 
+# Prime Video
 DOMAIN-KEYWORD,avoddashs
-DOMAIN,atv-ps.amazon.com
 DOMAIN,avodmp4s3ww-a.akamaihd.net
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
 DOMAIN,d1xfray82862hr.cloudfront.net
@@ -10,23 +10,109 @@ DOMAIN,d25xi40x97liuc.cloudfront.net
 DOMAIN,d27xxe7juh1us6.cloudfront.net
 DOMAIN,d3196yreox78o9.cloudfront.net
 DOMAIN,dmqdd6hw24ucf.cloudfront.net
-DOMAIN,ktpx.amazon.com
-DOMAIN,images-fe.ssl-images-amazon.com
-DOMAIN,images-na.ssl-images-amazon.com
-
-DOMAIN-SUFFIX,aboutamazon.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
-DOMAIN-SUFFIX,amazon.co.jp
+DOMAIN-SUFFIX,amazonvideo.com
+DOMAIN-SUFFIX,primevideo.com
+DOMAIN-SUFFIX,amazonprimevideo.com
+DOMAIN-SUFFIX,prime-video.com
+DOMAIN-SUFFIX,pv-cdn.net
+
+# Amazon Global Sites & Short Links
 DOMAIN-SUFFIX,amazon.com
+DOMAIN-SUFFIX,amazon.co.jp
+DOMAIN-SUFFIX,amazon.co.uk
+DOMAIN-SUFFIX,amazon.de
+DOMAIN-SUFFIX,amazon.fr
+DOMAIN-SUFFIX,amazon.ca
+DOMAIN-SUFFIX,amazon.com.au
+DOMAIN-SUFFIX,amazon.es
+DOMAIN-SUFFIX,amazon.it
+DOMAIN-SUFFIX,amazon.in
+DOMAIN-SUFFIX,amazon.sg
+DOMAIN-SUFFIX,amazon.nl
+DOMAIN-SUFFIX,amazon.se
+DOMAIN-SUFFIX,amazon.pl
+DOMAIN-SUFFIX,amazon.com.mx
+DOMAIN-SUFFIX,amazon.com.br
+DOMAIN-SUFFIX,amazon.ae
+DOMAIN-SUFFIX,amazon.sa
+DOMAIN-SUFFIX,amazon.com.tr
+DOMAIN-SUFFIX,amazon.com.be
+DOMAIN-SUFFIX,amazon.eg
+DOMAIN-SUFFIX,amazon.co.za
+DOMAIN-SUFFIX,amzn.to
+DOMAIN-SUFFIX,amzn.eu
+DOMAIN-SUFFIX,amzn.asia
+DOMAIN-SUFFIX,a.co
+DOMAIN-SUFFIX,ssl-images-amazon.com
+DOMAIN-SUFFIX,images-amazon.com
+DOMAIN-SUFFIX,media-amazon.com
+DOMAIN-SUFFIX,aboutamazon.com
+DOMAIN-SUFFIX,aboutamazon.co.jp
+DOMAIN-SUFFIX,aboutamazon.eu
 DOMAIN-SUFFIX,amazon.jobs
-DOMAIN-SUFFIX,amazonaws.com
+DOMAIN-SUFFIX,amazonuniversity.jobs
 DOMAIN-SUFFIX,amazontools.com
 DOMAIN-SUFFIX,amazontours.com
-DOMAIN-SUFFIX,amazonuniversity.jobs
-DOMAIN-SUFFIX,amazonvideo.com
-DOMAIN-SUFFIX,media-amazon.com
-DOMAIN-SUFFIX,pv-cdn.net
+DOMAIN-SUFFIX,amazonpay.com
 DOMAIN-SUFFIX,seattlespheres.com
+DOMAIN-SUFFIX,amazon-corp.com
 
-URL-REGEX,^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/
+# AWS
+DOMAIN-SUFFIX,amazonaws.com
+DOMAIN-SUFFIX,awsstatic.com
+DOMAIN-SUFFIX,aws.dev
+DOMAIN-SUFFIX,aws.a2z.com
+DOMAIN-SUFFIX,a2z.com
+DOMAIN-SUFFIX,awsapps.com
+DOMAIN-SUFFIX,awstrack.me
+DOMAIN-SUFFIX,amazon.aws
+DOMAIN-SUFFIX,amazon.dev
+DOMAIN-SUFFIX,amazon.science
+DOMAIN-SUFFIX,amazon.ai
+
+# Amazon Ecosystem & Subsidiaries
+DOMAIN-SUFFIX,audible.com
+DOMAIN-SUFFIX,audible.co.jp
+DOMAIN-SUFFIX,audible.co.uk
+DOMAIN-SUFFIX,audible.de
+DOMAIN-SUFFIX,audible.fr
+DOMAIN-SUFFIX,audible.ca
+DOMAIN-SUFFIX,audible.com.au
+DOMAIN-SUFFIX,goodreads.com
+DOMAIN-SUFFIX,imdb.com
+DOMAIN-SUFFIX,imdb.to
+DOMAIN-SUFFIX,boxofficemojo.com
+DOMAIN-SUFFIX,abebooks.com
+DOMAIN-SUFFIX,comixology.com
+DOMAIN-SUFFIX,zappos.com
+DOMAIN-SUFFIX,woot.com
+DOMAIN-SUFFIX,shopbop.com
+DOMAIN-SUFFIX,wholefoodsmarket.com
+DOMAIN-SUFFIX,ring.com
+DOMAIN-SUFFIX,eero.com
+DOMAIN-SUFFIX,blinkforhome.com
+DOMAIN-SUFFIX,alexa.com
+
+# ------------------------------------------------------------------------------
+# Retired: amazon_ip.list (merged as disabled note on 2026-11-23)
+# 原因：以下來自舊版 ACL4SSR/Amazon.list 的 AWS / CloudFront 大網段過於寬泛，
+# 容易把部署在 AWS 上的第三方服務按 IP 誤吸進 Amazon 分流，且部分網段屬 CloudFront，
+# 與 ▶ Cloudfront 職責重疊，故改以純域名規則為主、僅保留以下紀錄備忘。
+# ------------------------------------------------------------------------------
+# IP-CIDR,13.32.0.0/15,no-resolve
+# IP-CIDR,13.35.0.0/17,no-resolve
+# IP-CIDR,18.184.0.0/15,no-resolve
+# IP-CIDR,18.194.0.0/15,no-resolve
+# IP-CIDR,18.208.0.0/13,no-resolve
+# IP-CIDR,18.232.0.0/14,no-resolve
+# IP-CIDR,52.58.0.0/15,no-resolve
+# IP-CIDR,52.74.0.0/16,no-resolve
+# IP-CIDR,52.77.0.0/16,no-resolve
+# IP-CIDR,52.84.0.0/15,no-resolve
+# IP-CIDR,52.200.0.0/13,no-resolve
+# IP-CIDR,54.93.0.0/16,no-resolve
+# IP-CIDR,54.156.0.0/14,no-resolve
+# IP-CIDR,54.226.0.0/15,no-resolve
+# IP-CIDR,54.230.156.0/22,no-resolve

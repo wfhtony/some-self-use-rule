@@ -1,4 +1,12 @@
+# Amazon China
 DOMAIN-SUFFIX,amazon.cn
 DOMAIN-SUFFIX,z.cn
-
 DOMAIN,images-cn.ssl-images-amazon.com
+
+# AWS / CloudFront China (Sinnet / NWCD)
+DOMAIN-SUFFIX,amazonaws.cn
+DOMAIN-SUFFIX,amazonaws.com.cn
+DOMAIN-SUFFIX,aws-border.cn
+DOMAIN-SUFFIX,aws-icp-domain-manager.cn
+DOMAIN-SUFFIX,amazonaws-china.com
+DOMAIN-SUFFIX,cloudfront.cn

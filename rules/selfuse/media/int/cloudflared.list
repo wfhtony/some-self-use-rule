@@ -1,4 +1,5 @@
 PROCESS-NAME,cloudflared
+PROCESS-NAME,cloudflared.exe
 
 # 如果有用FakeIP的話，建議將以下域名添加至「fake-ip-filter」中。
 # https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/deploy-tunnels/tunnel-with-firewall/
@@ -6,6 +7,8 @@ DOMAIN-SUFFIX,cftunnel.com
 #DOMAIN,h2.cftunnel.com
 #DOMAIN,quic.cftunnel.com
 DOMAIN-SUFFIX,argotunnel.com
+DOMAIN-SUFFIX,cfargotunnel.com
+DOMAIN-SUFFIX,trycloudflare.com
 DOMAIN-SUFFIX,cloudflareaccess.com
 DOMAIN,pqtunnels.cloudflareresearch.com
 
