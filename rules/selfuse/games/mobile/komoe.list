@@ -1,1 +1,4 @@
 DOMAIN-SUFFIX,komoejoy.com
+# 涵蓋賽馬娘繁中服（uma.komoejoy.com / line*-sdk-*.komoejoy.com）
+#DL (dl.list): l11-prod-patch-uma.komoejoy.com / l16-prod-patch-uma.komoejoy.com
+#DL (direct_dl.list): l12-prod-patch-uma.komoejoy.com / l17-prod-patch-uma.komoejoy.com

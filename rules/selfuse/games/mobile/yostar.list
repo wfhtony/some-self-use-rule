@@ -1,0 +1,36 @@
+# Yostar Platform / SDK / ID / Shop / Pictures
+DOMAIN-SUFFIX,yostar.co.jp
+DOMAIN-SUFFIX,yo-star.com
+DOMAIN-SUFFIX,yostarplat.com
+DOMAIN-SUFFIX,yostarshop.com
+DOMAIN-SUFFIX,yostar-pictures.co.jp
+
+# Arknights (JP / Global / KR — Yostar published)
+DOMAIN-SUFFIX,arknights.jp
+DOMAIN-SUFFIX,arknights.global
+DOMAIN-SUFFIX,arknights.kr
+#DL (direct_dl.list): ark-jp-static-online.yo-star.com
+
+# Blue Archive (JP — 註：2027/01 預計移交 Nexon，屆時視網域變動調整)
+DOMAIN-SUFFIX,bluearchive.jp
+DOMAIN-SUFFIX,bluearchiveyostar.com
+#DL (dl.list): prod-clientpatch.bluearchiveyostar.com / d2k5sze6zgexh.cloudfront.net
+
+# Azur Promilia (JP)
+DOMAIN-SUFFIX,azurpromilia.jp
+#DL (dl.list): pjs-static.azurpromilia.jp
+
+# Azur Lane (JP; EN uses azurlane.yo-star.com covered by yo-star.com)
+DOMAIN-SUFFIX,azurlane.jp
+
+# Mahjong Soul (JP; EN uses mahjongsoul.yo-star.com; excludes TW/CN-int maj-soul.com)
+DOMAIN-SUFFIX,mahjongsoul.com
+
+# Stella Sora (Yostar in-house, JP / Global / KR)
+DOMAIN-SUFFIX,stellasora.jp
+DOMAIN-SUFFIX,stellasora.global
+DOMAIN-SUFFIX,stellasora.kr
+DOMAIN-SUFFIX,stargazer-games.com
+
+# CookieRun: Tower of Adventures (JP)
+DOMAIN-SUFFIX,cookierun-towerofadventures.jp

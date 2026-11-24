@@ -3,9 +3,9 @@
 DOMAIN-SUFFIX,ark-jp-static-online.yo-star.com
 
 ##mihoyo
-DOMAIN-KEYWORD,mihoyo
+#DOMAIN-KEYWORD,mihoyo
 #DOMAIN-KEYWORD,hoyoverse
-DOMAIN-SUFFIX,mihoyo.com
+#DOMAIN-SUFFIX,mihoyo.com
 #DOMAIN-SUFFIX,hoyoverse.com
 DOMAIN-SUFFIX,hoyo.link
 DOMAIN-SUFFIX,hoyolab.com
@@ -20,7 +20,7 @@ DOMAIN-SUFFIX,miyoushe.com
 DOMAIN-SUFFIX,download-porter.hoyoverse.com
 
 #genshin
-DOMAIN-SUFFIX,yuanshen.com
+#DOMAIN-SUFFIX,yuanshen.com
 DOMAIN-SUFFIX,wsdvs.com
 DOMAIN-SUFFIX,autopatchhk.yuanshen.com
 #DOMAIN-SUFFIX,autopatchhk.yuanshen.com.wsdvs.com
@@ -41,7 +41,6 @@ DOMAIN-SUFFIX,autopatchos.starrails.com
 #DOMAIN-SUFFIX,autopatchos.starrails.com.cdn.dnsv1.com
 #DOMAIN-SUFFIX,autopatchos.starrails.com.akamaized.net
 #DOMAIN-SUFFIX,autopatchos.starrails.com.w.kunlunsl.com
-DOMAIN-SUFFIX,autopatchcn.bhsr.com
 
 #zzz
 DOMAIN-SUFFIX,juequling.com
@@ -53,10 +52,8 @@ DOMAIN-SUFFIX,autopatchos.zenlesszonezero.com
 #DOMAIN-SUFFIX,autopatchos.zenlesszonezero.com.cdn.cloudflare.net
 #DOMAIN-SUFFIX,autopatchos.zenlesszonezero.com.volcgslb.com
 #DOMAIN-SUFFIX,autopatchos.zenlesszonezero.com.cy-isp.com
-DOMAIN-SUFFIX,autopatchcn.juequling.com
 
 #uma_komoe
-DOMAIN-KEYWORD,prod-patch-uma
 ##amazon
 DOMAIN-SUFFIX,l12-prod-patch-uma.komoejoy.com
 ##tencent

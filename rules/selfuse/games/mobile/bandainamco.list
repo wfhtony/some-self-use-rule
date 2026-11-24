@@ -1,0 +1,30 @@
+# Bandai Namco Mobile / iM@S General
+# 註：bn-ent.net 與 bandainamcoid.com 已於上方 media/jp/asobistore.list (🌏 JPMEDIA) 涵蓋
+DOMAIN-SUFFIX,bn765.com
+DOMAIN-SUFFIX,idolmaster-official.jp
+DOMAIN-SUFFIX,idolmaster.jp
+
+# CGSS
+DOMAIN-SUFFIX,starlight-stage.jp
+DOMAIN-SUFFIX,starlight-spot.jp
+#DL (dl.list): asset-starlight-stage.akamaized.net
+
+# Bandai Channel (CGSS)
+DOMAIN-SUFFIX,bcbandainamcoct-a.akamaihd.net
+DOMAIN-SUFFIX,bch308680.akamaized.net
+DOMAIN-SUFFIX,bch308682.akamaized.net
+
+# Shiny Colors (enza)
+DOMAIN-SUFFIX,enza.fun
+DOMAIN-SUFFIX,cdn.ravenjs.com
+
+# Shiny Colors Song for Prism (scs4p)
+# song4.prism.bn765.com / asset.beta.song4.prism.bn765.com 已由 bn765.com 涵蓋
+
+# MLTD
+DOMAIN-SUFFIX,d2sf4w9bkv485c.cloudfront.net
+DOMAIN-SUFFIX,theaterdays.appspot.com
+
+# GKMAS
+DOMAIN-SUFFIX,game-gakuen-idolmaster.jp
+#DL (dl.list): object.asset.game-gakuen-idolmaster.jp

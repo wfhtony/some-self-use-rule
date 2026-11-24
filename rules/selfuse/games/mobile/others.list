@@ -1,8 +1,6 @@
-# adjust
+# adjust (置於 adblock.list 之前放行，避免手遊啟動卡住)
 DOMAIN-SUFFIX,adjust.com
 
 # GameWith
 DOMAIN-SUFFIX,gamewith.jp
-DOMAIN-KEYWORD,gamewith-tool
-DOMAIN-KEYWORD,gamewith
-
+DOMAIN-SUFFIX,gamewith.ai

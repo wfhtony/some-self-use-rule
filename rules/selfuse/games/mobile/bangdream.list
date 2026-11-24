@@ -1,11 +1,9 @@
-#JP
+# JP
 DOMAIN-SUFFIX,garupa.jp
-DOMAIN,api.garupa.jp
 
-#OurNotes
+# OurNotes
 DOMAIN-SUFFIX,bang-dream-on.jp
-DOMAIN,api.bang-dream-on.jp
 
-#DL
+# DL (direct_dl.list)
 #DOMAIN,content.garupa.jp
 #DOMAIN,static.bang-dream-on.jp

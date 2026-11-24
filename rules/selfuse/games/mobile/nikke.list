@@ -8,10 +8,10 @@ IP-CIDR,43.152.114.31/32,no-resolve
 DOMAIN-SUFFIX,playerinfinite.com
 DOMAIN-SUFFIX,levelinfinite.com
 
-#DL
-DOMAIN,cloud.nikke-kr.com
+# DL (covered by nikke-kr.com)
+#DOMAIN,cloud.nikke-kr.com
 
-#PC
+# PC
 DOMAIN-SUFFIX,jupiterlauncher.com
 DOMAIN-SUFFIX,fleetlogd.com
 DOMAIN-SUFFIX,truekex.com

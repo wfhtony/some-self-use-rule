@@ -1,0 +1,16 @@
+# GREE
+DOMAIN-SUFFIX,gree-apps.net
+DOMAIN-SUFFIX,gree.net
+
+# WFS (Wright Flyer Studios)
+DOMAIN-SUFFIX,wrightflyer.net
+DOMAIN-SUFFIX,wfs.games
+
+# Heaven Burns Red (JP)
+DOMAIN-SUFFIX,heaven-burns-red.com
+# api.heaven-burns-red.wfs.games 已由 wfs.games 涵蓋
+#DL (direct_dl.list): heaven-burns-red-assets.akamaized.net
+
+# Another Eden (JP)
+DOMAIN-SUFFIX,another-eden.jp
+#DL (direct_dl.list): cdn-another-eden.gree.net
