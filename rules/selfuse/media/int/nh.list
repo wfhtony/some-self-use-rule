@@ -2,9 +2,12 @@
 DOMAIN-KEYWORD,nhentai
 DOMAIN-SUFFIX,nhentai.net
 
-#kemono_party
-DOMAIN-SUFFIX,kemono.party
+#kemono
+#DOMAIN-SUFFIX,kemono.party
+DOMAIN-SUFFIX,kemono.cr
+DOMAIN-SUFFIX,kemono.su
+DOMAIN-SUFFIX,coomer.st
+DOMAIN-SUFFIX,coomer.su
 
 #Chaika
 DOMAIN-SUFFIX,chaika.moe
-DOMAIN-SUFFIX,panda.chaika.moe

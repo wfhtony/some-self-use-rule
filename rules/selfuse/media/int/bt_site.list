@@ -4,11 +4,9 @@
 #Nyaa
 DOMAIN-SUFFIX,nyaa.si
 
-#rarbg
-DOMAIN-SUFFIX,rarbg.to
-
 #蜜柑
 DOMAIN-SUFFIX,mikanani.me
+DOMAIN-SUFFIX,mikanime.tv
 
 #萌番組
 DOMAIN-SUFFIX,bangumi.moe

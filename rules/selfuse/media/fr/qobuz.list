@@ -21,3 +21,7 @@ DOMAIN-SUFFIX,qobuz.se
 DOMAIN-SUFFIX,qobuz.fi
 DOMAIN-SUFFIX,qobuz.net
 DOMAIN-SUFFIX,qobuz.org
+
+# e-onkyo music（2024/10 已關停並整合至 Qobuz Japan，僅作註解存檔）
+#DOMAIN-SUFFIX,e-onkyo.com
+#DOMAIN-SUFFIX,e-onkyo-dl.co3.co.jp
