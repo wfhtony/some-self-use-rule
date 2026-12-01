@@ -1,2 +1,12 @@
-#STV_Player
+# STV Player
 DOMAIN-SUFFIX,stv.tv
+
+# Channel 4 (formerly All 4)
+DOMAIN-SUFFIX,channel4.com
+DOMAIN-SUFFIX,c4assets.com
+
+# ITV / ITVX
+DOMAIN-SUFFIX,itv.com
+DOMAIN-SUFFIX,itvx.com
+DOMAIN-SUFFIX,itvstatic.com
+DOMAIN,itvpnpmobile-a.akamaihd.net

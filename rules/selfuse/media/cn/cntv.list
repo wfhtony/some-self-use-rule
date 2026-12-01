@@ -1,6 +1,5 @@
 DOMAIN-SUFFIX,jdshipin.com
 DOMAIN-SUFFIX,163189.xyz
-DOMAIN,o11.163189.xyz
 #DOMAIN,hls.iill.top
 DOMAIN,tv.iill.top
 DOMAIN-SUFFIX,132.us.kg
@@ -9,7 +8,10 @@ DOMAIN-SUFFIX,0472.org
 
 
 #CCTV
+DOMAIN-SUFFIX,cctv.com
 DOMAIN-SUFFIX,cctv.cn
+DOMAIN-SUFFIX,cctvpic.com
+DOMAIN-SUFFIX,livechina.com
 DOMAIN-SUFFIX,yangshipin.cn
 IP-CIDR,183.206.0.0/15,no-resolve
 

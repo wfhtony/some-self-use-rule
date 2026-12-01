@@ -1,0 +1,24 @@
+# 本地下載器進程直連（本地化取代含無效 URL-REGEX 之 ACL4SSR/Download.list）
+PROCESS-NAME,aria2c
+PROCESS-NAME,aria2c.exe
+PROCESS-NAME,qbittorrent
+PROCESS-NAME,qbittorrent.exe
+PROCESS-NAME,qbittorrent-nox
+PROCESS-NAME,Transmission
+PROCESS-NAME,Transmission.exe
+PROCESS-NAME,transmission-daemon
+PROCESS-NAME,uTorrent.exe
+PROCESS-NAME,WebTorrent
+PROCESS-NAME,WebTorrent.exe
+PROCESS-NAME,fdm
+PROCESS-NAME,fdm.exe
+PROCESS-NAME,Folx
+PROCESS-NAME,NetTransport.exe
+PROCESS-NAME,Motrix
+PROCESS-NAME,Motrix.exe
+PROCESS-NAME,Thunder
+PROCESS-NAME,Thunder.exe
+PROCESS-NAME,DownloadService.exe
+PROCESS-NAME,baidunetdisk
+PROCESS-NAME,baidunetdisk.exe
+PROCESS-NAME,Weiyun.exe

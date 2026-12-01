@@ -1,0 +1,9 @@
+# ABC（本地化取代 ACL4SSR/ABC.list）
+# 註：edgedatg.com 與 cdn.registerdisney.go.com 由下方 disneyplus.list（🎞 Netflix）涵蓋，避免跨組衝突
+DOMAIN-SUFFIX,abc.com
+DOMAIN-SUFFIX,abc.go.com
+DOMAIN-SUFFIX,abcnews.com
+DOMAIN-SUFFIX,abc-studios.com
+
+# PBS（本地化取代 ACL4SSR/PBS.list）
+DOMAIN-SUFFIX,pbs.org
