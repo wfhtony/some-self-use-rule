@@ -1,4 +1,16 @@
+# Mastodon & Fediverse (Global)
+# DOMAIN-KEYWORD,mastodon covers joinmastodon.org, mastodon.social, mastodon.online, mastodon.world, mastodon.cloud, etc.
 DOMAIN-KEYWORD,mastodon
-DOMAIN-SUFFIX,joinmastodon.org
-DOMAIN-SUFFIX,mastodon.social
-DOMAIN-SUFFIX,mastodon.online
+DOMAIN-SUFFIX,masto.host
+DOMAIN-SUFFIX,mstdn.social
+DOMAIN-SUFFIX,mas.to
+DOMAIN-SUFFIX,baraag.net
+DOMAIN-SUFFIX,hachyderm.io
+DOMAIN-SUFFIX,fosstodon.org
+DOMAIN-SUFFIX,infosec.exchange
+
+# Chinese Fediverse Instances
+DOMAIN-SUFFIX,o3o.ca
+DOMAIN-SUFFIX,bgme.me
+DOMAIN-SUFFIX,cmx.im
+DOMAIN-SUFFIX,alive.bar

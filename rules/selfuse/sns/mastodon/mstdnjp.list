@@ -1,1 +1,17 @@
+# Mastodon JP
 DOMAIN-SUFFIX,mstdn.jp
+DOMAIN-SUFFIX,pawoo.net
+DOMAIN-SUFFIX,fedibird.com
+DOMAIN-SUFFIX,kmy.blue
+
+# Misskey & JP Fediverse
+# DOMAIN-KEYWORD,misskey covers misskey.io, misskeyusercontent.jp/.com, misskey.cloud, misskey-hub.net, misskey.design, misskey.art, etc.
+# Retired: misskey.cf (Freenom .cf revoked 2023-06, NXDOMAIN)
+DOMAIN-KEYWORD,misskey
+DOMAIN-SUFFIX,xn--931a.moe
+DOMAIN-SUFFIX,s3.arkjp.net
+DOMAIN-SUFFIX,nijimiss.moe
+DOMAIN-SUFFIX,nijimiss.com
+DOMAIN-SUFFIX,nijimissusercontent.app
+DOMAIN-SUFFIX,submarin.online
+DOMAIN-SUFFIX,sushi.ski
