@@ -45,7 +45,8 @@ IP-CIDR,203.205.248.0/21,no-resolve
 # baidu_hk
 IP-CIDR,45.113.194.0/23,no-resolve
 IP-CIDR,103.235.44.0/22,no-resolve
-IP-CIDR,180.76.0.0/16,no-resolve
+# 180.76.0.0/16 為中國大陸百度雲段（RDAP: Baidu CN），非香港段，移出避免誤走 HKMEDIA
+#IP-CIDR,180.76.0.0/16,no-resolve
 IP-CIDR,203.90.238.0/24,no-resolve
 
 # hw_hk
