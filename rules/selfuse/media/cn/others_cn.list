@@ -39,4 +39,4 @@ DOMAIN-SUFFIX,xmancdn.net
 DOMAIN-SUFFIX,api-huacloud.net
 DOMAIN-SUFFIX,api-flowercloud.com
 DOMAIN-SUFFIX,api-huacloud.com
-IP-CIDR,177.5.52.136/32
+IP-CIDR,177.5.52.136/32,no-resolve

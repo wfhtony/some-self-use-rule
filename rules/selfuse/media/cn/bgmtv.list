@@ -4,4 +4,4 @@ DOMAIN-SUFFIX,bgm.tv
 DOMAIN-SUFFIX,bangumi.tv
 DOMAIN-SUFFIX,chii.in
 DOMAIN,li350-137.members.linode.com
-IP-CIDR,178.79.181.137/32
+IP-CIDR,178.79.181.137/32,no-resolve

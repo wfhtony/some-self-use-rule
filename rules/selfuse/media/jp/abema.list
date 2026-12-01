@@ -1,4 +1,3 @@
-USER-AGENT,AbemaTV*
 DOMAIN-KEYWORD,abema
 # 注意：
 # api-abematv.bucketeer.jp
@@ -20,5 +19,3 @@ DOMAIN-SUFFIX,abema.adx.promo
 DOMAIN-SUFFIX,abematv.co.jp
 DOMAIN-SUFFIX,abemart.jp
 DOMAIN,contents-abema.com
-
-
