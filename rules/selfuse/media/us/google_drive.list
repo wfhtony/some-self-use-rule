@@ -1,0 +1,25 @@
+# Google Drive Core & Web Frontend
+DOMAIN-SUFFIX,drive.google.com
+DOMAIN-SUFFIX,googledrive.com
+DOMAIN-SUFFIX,drivefrontend-pa.clients6.google.com
+DOMAIN-SUFFIX,drivesharefrontend-pa.clients6.google.com
+DOMAIN-SUFFIX,docs.google.com
+
+# Google Drive Download & Export (User Content)
+DOMAIN-SUFFIX,drive.usercontent.google.com
+DOMAIN-SUFFIX,drive-data-export.usercontent.google.com
+DOMAIN-SUFFIX,drive-data-export-eu.usercontent.google.com
+DOMAIN-SUFFIX,docs.googleusercontent.com
+DOMAIN-KEYWORD,-docs.googleusercontent.com
+DOMAIN-SUFFIX,video-downloads.googleusercontent.com
+DOMAIN-SUFFIX,drive-thirdparty.googleusercontent.com
+
+# Google Drive Desktop / Mobile / API Upload & Download
+DOMAIN-SUFFIX,drivefrontend-pa.googleapis.com
+DOMAIN-SUFFIX,drive.googleapis.com
+DOMAIN-SUFFIX,drivelabels.googleapis.com
+DOMAIN-SUFFIX,driveactivity.googleapis.com
+DOMAIN,www.googleapis.com
+PROCESS-NAME,GoogleDriveFS.exe
+PROCESS-NAME,Google Drive
+PROCESS-NAME,com.google.android.apps.docs

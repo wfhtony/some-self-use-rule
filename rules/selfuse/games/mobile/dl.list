@@ -45,6 +45,16 @@ DOMAIN,ba.dn.nexoncdn.co.kr
 DOMAIN,prod-clientpatch.bluearchiveyostar.com
 DOMAIN,d2k5sze6zgexh.cloudfront.net
 
+#stellasora
+DOMAIN,nova-static.stellasora.jp
+DOMAIN,bak-nova-static.stellasora.jp
+DOMAIN,nova-static.stargazer-games.com
+DOMAIN,bak-nova-static.stargazer-games.com
+DOMAIN,nova-static.stellasora.global
+DOMAIN,bak-nova-static.stellasora.global
+DOMAIN,nova-static.stellasora.kr
+DOMAIN,bak-nova-static.stellasora.kr
+
 ##hypergryph
 #endfield (cloudfront)
 DOMAIN,d14fglc8twdsr6.cloudfront.net
