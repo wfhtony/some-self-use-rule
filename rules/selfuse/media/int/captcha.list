@@ -1,10 +1,20 @@
+# Google reCAPTCHA
 DOMAIN-SUFFIX,recaptcha.net
+DOMAIN,recaptcha.google.com
 
-DOMAIN-KEYWORD,hcaptcha
+# hCaptcha
 DOMAIN-SUFFIX,hcaptcha.com
 
-DOMAIN-KEYWORD,arkoselabs
+# Arkose Labs / FunCaptcha
 DOMAIN-SUFFIX,arkoselabs.com
-#DOMAIN,client-api.arkoselabs.com
+DOMAIN-SUFFIX,funcaptcha.com
+DOMAIN-SUFFIX,funcaptcha.co
 
+# Cloudflare Turnstile
 DOMAIN-SUFFIX,challenges.cloudflare.com
+
+# Friendly Captcha / MTCaptcha / DataDome
+DOMAIN-SUFFIX,friendlycaptcha.com
+DOMAIN-SUFFIX,friendlycaptcha.eu
+DOMAIN-SUFFIX,mtcaptcha.com
+DOMAIN-SUFFIX,captcha-delivery.com

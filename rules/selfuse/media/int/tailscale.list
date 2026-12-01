@@ -1,11 +1,14 @@
-DOMAIN-KEYWORD,tailscale
-PROCESS-NAME,tailscaled
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,tailscale.io
+DOMAIN-SUFFIX,ts.net
+PROCESS-NAME,tailscaled
+PROCESS-NAME,tailscaled.exe
+PROCESS-NAME,tailscale-ipn.exe
+PROCESS-NAME,com.tailscale.ipn
 
 # 如果有用FakeIP的話，建議將以下域名添加至「fake-ip-filter」中。
 # https://tailscale.com/kb/1082/firewall-ports
-DOMAIN,controlplane.tailscale.com
-DOMAIN,login.tailscale.com
-DOMAIN,log.tailscale.io
-DOMAIN,log.tailscale.com
+#DOMAIN,controlplane.tailscale.com
+#DOMAIN,login.tailscale.com
+#DOMAIN,log.tailscale.io
+#DOMAIN,log.tailscale.com
