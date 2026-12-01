@@ -1,2 +1,3 @@
-DOMAIN,uplaypc-s-ubisoft.cdn.ubionline.com.cn
+# Ubisoft Connect / Uplay 海外下載 CDN
+# 大陸 CDN（uplaypc-s-ubisoft.cdn.ubionline.com.cn）由底部 CN.list 直連
 DOMAIN-SUFFIX,cdn.ubi.com

@@ -1,9 +1,7 @@
-DOMAIN-KEYWORD,gog
+# GOG / GOG Galaxy（下載 CDN 見 gog_dl.list）
 DOMAIN-SUFFIX,gog.com
 DOMAIN-SUFFIX,gog-statics.com
+DOMAIN-SUFFIX,gog-services.com
+DOMAIN-SUFFIX,gogalaxy.com
 DOMAIN-SUFFIX,gog.qtlglb.com
-DOMAIN-SUFFIX,recommendations-api.gog.com
-DOMAIN-SUFFIX,sections.gog.com
-DOMAIN-SUFFIX,galaxy-promos.gog.com
-DOMAIN-SUFFIX,marketing-sections.gog.com
 DOMAIN,gog.salesmanago.com

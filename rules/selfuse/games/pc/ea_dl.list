@@ -1,0 +1,4 @@
+# EA App / Origin Download CDN
+DOMAIN,eaassets-a.akamaihd.net
+DOMAIN,origin-a.akamaihd.net
+DOMAIN-SUFFIX,cdn.ea.com

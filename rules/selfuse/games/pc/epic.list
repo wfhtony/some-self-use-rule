@@ -1,0 +1,28 @@
+# Epic Games / Unreal Engine / Fab（本地化取代 ACL4SSR/Epic.list，移除泛用 helpshift.com）
+# 下載 CDN 見 epic_dl.list（🎮 Game Download）
+DOMAIN-SUFFIX,epicgames.com
+DOMAIN-SUFFIX,epicgames.dev
+DOMAIN-SUFFIX,epicgamescdn.com
+DOMAIN-SUFFIX,unrealengine.com
+DOMAIN-SUFFIX,fab.com
+DOMAIN-SUFFIX,quixel.com
+DOMAIN-SUFFIX,quixel.se
+DOMAIN-SUFFIX,sketchfab.com
+DOMAIN-SUFFIX,twinmotion.com
+DOMAIN-SUFFIX,artstation.com
+DOMAIN-SUFFIX,artstationmedia.com
+DOMAIN-SUFFIX,realityscan.com
+DOMAIN-SUFFIX,easy.ac
+DOMAIN-SUFFIX,easyanticheat.net
+DOMAIN-SUFFIX,eac-cdn.com
+DOMAIN-SUFFIX,fortnite.com
+DOMAIN,fortnite-vod.akamaized.net
+DOMAIN-SUFFIX,rocketleague.com
+DOMAIN-SUFFIX,fallguys.com
+DOMAIN-SUFFIX,unrealtournament.com
+DOMAIN-SUFFIX,paragon.com
+DOMAIN-SUFFIX,playparagon.com
+DOMAIN-SUFFIX,battlebreakers.com
+DOMAIN-SUFFIX,roborecall.com
+DOMAIN-SUFFIX,shadowcomplex.com
+DOMAIN-SUFFIX,spyjinx.com

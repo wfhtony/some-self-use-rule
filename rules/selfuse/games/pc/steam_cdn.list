@@ -10,6 +10,7 @@ DOMAIN,steampipe.akamaized.net
 DOMAIN,steamstore-a.akamaihd.net
 DOMAIN,steamusercontent-a.akamaihd.net
 DOMAIN,steamuserimages-a.akamaihd.net
+DOMAIN,steamvideo-a.akamaihd.net
 DOMAIN,steampipe-kr.akamaized.net
 DOMAIN,steampipe-partner.akamaized.net
 DOMAIN,akamai.cdn.steampipe.steamcontent.com
@@ -30,13 +31,10 @@ DOMAIN,steam.apac.qtlglb.com
 
 #comcast
 DOMAIN,comcast.cdn.steampipe.steamcontent.com
+DOMAIN,edge.steam-dns.top.comcast.net
 
 #edgenext
 DOMAIN,edgenext.cdn.steampipe.steamcontent.com
-
-#HIGHWINDS
-DOMAIN,f3b7q2p3.ssl.hwcdn.net
-DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 
 #Telus
 DOMAIN,telus.cdn.steampipe.steamcontent.com

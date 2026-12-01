@@ -1,3 +1,4 @@
+DOMAIN-SUFFIX,playstation
 DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,playstation.net
 DOMAIN-SUFFIX,playstationnetwork.com
@@ -9,6 +10,9 @@ DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 #SIE
 DOMAIN-SUFFIX,sie.com
 DOMAIN-SUFFIX,sonyinteractive.com
+
+# PS Plus Cloud Streaming (formerly PS Now)
+DOMAIN-SUFFIX,gaikai.com
 
 #gran-turismo
 DOMAIN-SUFFIX,gran-turismo.com
