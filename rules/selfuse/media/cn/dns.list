@@ -1,12 +1,15 @@
 #DNSPOD
 IP-CIDR,119.29.29.29/32,no-resolve
+IP-CIDR6,2402:4e00::/128,no-resolve
+IP-CIDR6,2402:4e00:1::/128,no-resolve
 DOMAIN-SUFFIX,doh.pub
 
 #ALI
 IP-CIDR,223.5.5.5/32,no-resolve
 IP-CIDR,223.6.6.6/32,no-resolve
+IP-CIDR6,2400:3200::1/128,no-resolve
+IP-CIDR6,2400:3200:baba::1/128,no-resolve
 DOMAIN-SUFFIX,alidns.com
-DOMAIN,dns.alidns.com
 
 #114
 IP-CIDR,114.114.114.114/32,no-resolve

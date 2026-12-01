@@ -8,7 +8,7 @@ DOMAIN-KEYWORD,netflixdnstest
 # Domains & suffixes
 DOMAIN,netflix.com.edgesuite.net
 DOMAIN,h-netflix.online-metrix.net
-DOMAIN-SUFFIX,fast.com
+# fast.com 由頂端 netflix-fast_com.list (🚥 Speed Testing) 專管
 DOMAIN-SUFFIX,netflix.com
 DOMAIN-SUFFIX,netflix.net
 DOMAIN-SUFFIX,netflix.ca

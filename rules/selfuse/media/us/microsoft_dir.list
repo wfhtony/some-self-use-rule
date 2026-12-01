@@ -64,6 +64,5 @@ DOMAIN-SUFFIX,bing.cn
 DOMAIN-SUFFIX,bing.com.cn
 DOMAIN,cn.bing.com
 DOMAIN-SUFFIX,dl.delivery.mp.microsoft.com
-DOMAIN-SUFFIX,tlu.dl.delivery.mp.microsoft.com
 DOMAIN,download.microsoft.com
 DOMAIN,download.windowsupdate.com

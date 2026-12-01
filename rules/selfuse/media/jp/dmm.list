@@ -1,4 +1,3 @@
-DOMAIN-KEYWORD,dmm
 DOMAIN-SUFFIX,dmm.com
 DOMAIN-SUFFIX,dmm-extension.com
 DOMAIN-SUFFIX,dmm.hk
@@ -13,11 +12,7 @@ DOMAIN-SUFFIX,dmmrex.com
 #DOMAIN-SUFFIX,cdn.pics.games.dmm.co.jp
 
 #DMM_TV
-DOMAIN-SUFFIX,beacon.dmm.com
 #DOMAIN-SUFFIX,spotst001p.hs.llnwd.net
 #DOMAIN-SUFFIX,stc025.dmm.com
 #DOMAIN-SUFFIX,stc008.dmm.com
-DOMAIN-SUFFIX,awsimgsrc.dmm.com
 DOMAIN-SUFFIX,d25ifn8wrt1hcl.cloudfront.net
-DOMAIN-SUFFIX,vod-plain.dmm.com
-DOMAIN-SUFFIX,prd.api.thap.dmm.com

@@ -1,5 +1,4 @@
 # PTT
-DOMAIN-KEYWORD,ptt
 DOMAIN-SUFFIX,ptt.cc
 
 # Komica
@@ -20,6 +19,4 @@ DOMAIN-SUFFIX,komica.yucie.net
 DOMAIN-SUFFIX,komica2.net
 DOMAIN-SUFFIX,komica2.cc
 DOMAIN-SUFFIX,komicolle.org
-DOMAIN-SUFFIX,wiki.komica.org
-DOMAIN-SUFFIX,yuki.komica.org
 DOMAIN-SUFFIX,rekowiki.org

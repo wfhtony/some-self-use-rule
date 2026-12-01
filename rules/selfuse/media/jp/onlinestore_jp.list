@@ -1,11 +1,9 @@
 # mora
-DOMAIN-KEYWORD,mora
 DOMAIN-SUFFIX,mora.jp
 
 # ototoy
 DOMAIN-KEYWORD,ototoy
 DOMAIN-SUFFIX,ototoy.jp
-DOMAIN-SUFFIX,api.ototoy.jp
 
 # bookwalker-JP
 #DOMAIN-KEYWORD,bookwalker

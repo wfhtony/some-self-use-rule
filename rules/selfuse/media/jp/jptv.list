@@ -6,7 +6,6 @@ DOMAIN-SUFFIX,animehd.club
 
 ## akamai
 #Abema
-DOMAIN-SUFFIX,abematv.akamaized.net
 #DOMAIN-SUFFIX,vod-abematv.akamaized.net
 #DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
 #DOMAIN-SUFFIX,ds-linear-abematv.akamaized.net
