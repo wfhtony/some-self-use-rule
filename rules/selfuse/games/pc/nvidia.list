@@ -1,0 +1,7 @@
+# NVIDIA / GeForce（驅動與更新大檔下載見 nv_gfe.list）
+# 走代理避免中國大陸地區強制重定向至 nvidia.cn；nvidia.cn / geforce.cn 由底部 CN.list 直連
+DOMAIN-SUFFIX,nvidia.com
+DOMAIN-SUFFIX,geforce.com
+DOMAIN-SUFFIX,nvidiagrid.net
+DOMAIN-SUFFIX,shotwithgeforce.com
+DOMAIN-SUFFIX,gputechconf.com

@@ -1,14 +1,6 @@
-# NVIDIA App / GeForce Experience / Driver Downloads
-# 不收錄泛 nvidia.com，避免官網／開發者／AI 流量全歸入 Game Download
+# NVIDIA App / GeForce Driver & OTA Downloads
+# 官網、帳號與地理定位服務（nvidia.com / geforce.com / nvidiagrid.net）見 nvidia.list（🎮 Game Store），避免中國大陸地區強制重定向
 DOMAIN-SUFFIX,download.nvidia.com
 DOMAIN-SUFFIX,download.nvidia.cn
-DOMAIN-SUFFIX,gfwsl.geforce.com
 DOMAIN-SUFFIX,ota.nvidia.com
 DOMAIN-SUFFIX,ota-downloads.nvidia.com
-DOMAIN-SUFFIX,nvidiagrid.net
-DOMAIN,accounts.nvgs.nvidia.com
-DOMAIN,images.nvidia.com
-DOMAIN,events.gfe.nvidia.com
-DOMAIN,lightstep.kaizen.nvidia.com
-DOMAIN,services.gfe.nvidia.com
-DOMAIN,geo-location-api.gx.nvidia.com
