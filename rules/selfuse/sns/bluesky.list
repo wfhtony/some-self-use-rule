@@ -1,13 +1,13 @@
 # Bluesky Social
-DOMAIN-KEYWORD,bsky
 DOMAIN-SUFFIX,bsky.app
 DOMAIN-SUFFIX,bsky.social
 DOMAIN-SUFFIX,bsky.network
+DOMAIN-SUFFIX,bsky.link
 
 # Bluesky PBLLC
-DOMAIN-KEYWORD,blueskyweb
+DOMAIN-SUFFIX,blueskyweb.xyz
 DOMAIN-SUFFIX,blueskyweb.org
 
 # AT Protocol
-DOMAIN-KEYWORD,atproto
 DOMAIN-SUFFIX,atproto.com
+DOMAIN-SUFFIX,plc.directory
