@@ -9,4 +9,5 @@ DOMAIN-SUFFIX,ndmdhs.com
 #DOMAIN-SUFFIX,api.iac.meta.ndmdhs.com
 #DOMAIN-SUFFIX,bdcore-apr-lb.bda.ndmdhs.com
 #DOMAIN-SUFFIX,musiccenter-cdn.meta.ndmdhs.com
-DOMAIN-SUFFIX,service.signalr.net
+# 過寬泛用 Azure SignalR，避免攔截 Microsoft 流量
+#DOMAIN-SUFFIX,service.signalr.net

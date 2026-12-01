@@ -1,0 +1,13 @@
+# 本地化精簡自 ACL4SSR/UnBan.list（置於 adblock.list 之前防止誤殺）
+# Getui 地震預警
+DOMAIN-SUFFIX,dizhensubao.getui.com
+# Tencent Video FairPlay / 播放核心
+DOMAIN,fairplay.l.qq.com
+DOMAIN,vd.l.qq.com
+# Mozilla 追蹤保護清單更新
+DOMAIN-SUFFIX,tracking-protection.cdn.mozilla.net
+# Hypixel
+DOMAIN,rewards.hypixel.net
+# Koodo Mobile（避免命中 int/adblock.list 中的 DOMAIN-KEYWORD,domob）
+DOMAIN-SUFFIX,koodomobile.com
+DOMAIN-SUFFIX,koodomobile.ca

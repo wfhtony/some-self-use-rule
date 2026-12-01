@@ -1,7 +1,6 @@
 # https://raw.githubusercontent.com/seiry/PCDNFilter-clash/refs/heads/main/pcdn.yaml
 
 # --- DOMAIN-SUFFIX ---
-DOMAIN-SUFFIX,gjfzpt.cn
 DOMAIN-SUFFIX,szbdyd.com
 DOMAIN-SUFFIX,bsccdn.net
 DOMAIN-SUFFIX,pkoplink.com
