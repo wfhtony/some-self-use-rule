@@ -1,0 +1,6 @@
+# Hami Video (中華電信)
+# DOMAIN-KEYWORD,hamivideo covers hamivideo.hinet.net, *-hamivideo.cdn.hinet.net, *-hamivideo2.cdn.hinet.net, etc.
+DOMAIN-KEYWORD,hamivideo
+DOMAIN-SUFFIX,ott.hinet.net
+DOMAIN-SUFFIX,t.ssp.hinet.net
+DOMAIN,hls-hichannel.cdn.hinet.net

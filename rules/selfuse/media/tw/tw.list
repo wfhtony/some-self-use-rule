@@ -2,3 +2,7 @@ DOMAIN-SUFFIX,tw
 DOMAIN-SUFFIX,xn--kprw13d
 DOMAIN-SUFFIX,xn--kpry57d
 DOMAIN-SUFFIX,taipei
+
+# Chunghwa Telecom (HiNet / Emome) Taiwan ISP & CDN catch-all (placed after bahamut.list)
+DOMAIN-SUFFIX,hinet.net
+DOMAIN-SUFFIX,emome.net
