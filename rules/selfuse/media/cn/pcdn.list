@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,mcdn.bilivideo.cn
 DOMAIN-SUFFIX,tpa-hcdn.iqiyi.com
 DOMAIN-SUFFIX,pcdn.xmcdn.com
 DOMAIN-SUFFIX,pcdn.yximgs.com
+DOMAIN-SUFFIX,antpcdn.com
 
 # --- DOMAIN-REGEX（需 Clash.Meta；成本較高，置於最後）---
 DOMAIN-REGEX,^.*pcdn.*biliapi\.net$
