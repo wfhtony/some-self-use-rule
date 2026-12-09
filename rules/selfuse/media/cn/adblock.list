@@ -2,7 +2,7 @@
 # 境內（解析落在 CN 段）廣告 / 追蹤網域
 # 本地整理：ACL4SSR BanAD / BanProgramAD、SukkaW legacy non_ip/reject 等
 # 去重 + 依解析 IP（DoH + china_ip_route）分流；已移除上游水印與 IP-CIDR 規則
-# 規則數：域名 1046 / 關鍵字 18
+# 規則數：域名 1045 / 關鍵字 18
 
 # --- DOMAIN（精確）---
 DOMAIN,adsmind.apdcdn.tc.qq.com
@@ -137,6 +137,7 @@ DOMAIN-SUFFIX,ad.qun.qq.com
 DOMAIN-SUFFIX,ad.sina.com.cn
 DOMAIN-SUFFIX,ad.thepaper.cn
 DOMAIN-SUFFIX,ad.toutiao.com
+DOMAIN-SUFFIX,ad.weibo.com
 DOMAIN-SUFFIX,ad.xiaomi.com
 DOMAIN-SUFFIX,ad.zhangyue.com
 DOMAIN-SUFFIX,ad1.xiaomi.com
@@ -166,6 +167,7 @@ DOMAIN-SUFFIX,adpro.cn
 DOMAIN-SUFFIX,adproxy.autohome.com.cn
 DOMAIN-SUFFIX,adpush.cn
 DOMAIN-SUFFIX,adquan.com
+DOMAIN-SUFFIX,ads.heytapmobi.com
 DOMAIN-SUFFIX,ads.house365.com
 DOMAIN-SUFFIX,ads.service.kugou.com
 DOMAIN-SUFFIX,ads.sohu.com
@@ -178,9 +180,11 @@ DOMAIN-SUFFIX,adsence.sogou.com
 DOMAIN-SUFFIX,adservice.google.com
 DOMAIN-SUFFIX,adsfile.bssdlbig.kugou.com
 DOMAIN-SUFFIX,adsfile.qq.com
+DOMAIN-SUFFIX,adsfs.heytapimage.com
 DOMAIN-SUFFIX,adshownew.it168.com
 DOMAIN-SUFFIX,adslot.uc.cn
 DOMAIN-SUFFIX,adsmogo.com
+DOMAIN-SUFFIX,adstrategy.biz.weibo.com
 DOMAIN-SUFFIX,adui.tg.meitu.com
 DOMAIN-SUFFIX,adups.com
 DOMAIN-SUFFIX,adv.ccb.com
@@ -342,6 +346,7 @@ DOMAIN-SUFFIX,crasheye.cn
 DOMAIN-SUFFIX,cre.dp.sina.cn
 DOMAIN-SUFFIX,crs.baidu.cn
 DOMAIN-SUFFIX,crs.baidu.com
+DOMAIN-SUFFIX,cs02-pps-drcn.dbankcdn.com
 DOMAIN-SUFFIX,csi.gstatic.com
 DOMAIN-SUFFIX,ctr.hd.sohu.com
 DOMAIN-SUFFIX,ctrmi.com
@@ -381,6 +386,7 @@ DOMAIN-SUFFIX,dol.tianyaui.cn
 DOMAIN-SUFFIX,domob.cn
 DOMAIN-SUFFIX,domob.com.cn
 DOMAIN-SUFFIX,dotcounter.douyutv.com
+DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doumob.com
 DOMAIN-SUFFIX,download.2345.cn
 DOMAIN-SUFFIX,downmobile.kugou.com
@@ -475,8 +481,10 @@ DOMAIN-SUFFIX,godloveme.cn
 DOMAIN-SUFFIX,golden1.sogou.com
 DOMAIN-SUFFIX,golden1.sohu.com
 DOMAIN-SUFFIX,goods.tudou.com
+DOMAIN-SUFFIX,googleadservices-cn.com
 DOMAIN-SUFFIX,googleadservices.com
 DOMAIN-SUFFIX,googleadsserving.cn
+DOMAIN-SUFFIX,googlesyndication-cn.com
 DOMAIN-SUFFIX,gorgon.youdao.com
 DOMAIN-SUFFIX,goto.sogou.com
 DOMAIN-SUFFIX,gou.wps.cn
@@ -654,6 +662,8 @@ DOMAIN-SUFFIX,mo.res.wpscdn.cn
 DOMAIN-SUFFIX,moad.cn
 DOMAIN-SUFFIX,mobads-logs.baidu.cn
 DOMAIN-SUFFIX,mobads-logs.baidu.com
+DOMAIN-SUFFIX,mobads-logs.bcebos.com
+DOMAIN-SUFFIX,mobads-pre-config.cdn.bcebos.com
 DOMAIN-SUFFIX,mobads.baidu.cn
 DOMAIN-SUFFIX,mobads.baidu.com
 DOMAIN-SUFFIX,mobgi.com
@@ -719,6 +729,7 @@ DOMAIN-SUFFIX,p2plog.douyucdn.cn
 DOMAIN-SUFFIX,p2ptun.qq.com
 DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com
 DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com
+DOMAIN-SUFFIX,p3-ad-sign.byteimg.com
 DOMAIN-SUFFIX,pagead.google.com
 DOMAIN-SUFFIX,pagechoice.net
 DOMAIN-SUFFIX,pangolin.snssdk.com
@@ -795,6 +806,7 @@ DOMAIN-SUFFIX,res.gwifi.com.cn
 DOMAIN-SUFFIX,res.hunantv.com
 DOMAIN-SUFFIX,res.mi.baidu.com
 DOMAIN-SUFFIX,resolver.gslb.mi-idc.com
+DOMAIN-SUFFIX,reward-api.csjplatform.com
 DOMAIN-SUFFIX,rigel.baidustatic.com
 DOMAIN-SUFFIX,river.zhidao.baidu.com
 DOMAIN-SUFFIX,rj.baidu.cn

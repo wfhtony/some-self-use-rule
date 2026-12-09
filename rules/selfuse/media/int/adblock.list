@@ -2,7 +2,7 @@
 # 境外（非 CN 段）廣告 / 追蹤 / 挖礦網域
 # 本地整理：ACL4SSR BanAD / BanProgramAD、SukkaW legacy non_ip/reject 等
 # 去重 + 依解析 IP（DoH + china_ip_route）分流；已移除上游水印與 IP-CIDR 規則
-# 規則數：域名 720 / 關鍵字 149
+# 規則數：域名 737 / 關鍵字 149
 
 # --- DOMAIN（精確）---
 DOMAIN,api-js.mixpanel.com
@@ -60,6 +60,7 @@ DOMAIN-SUFFIX,acuityplatform.com
 DOMAIN-SUFFIX,acxiom-online.com
 DOMAIN-SUFFIX,ad-brix.com
 DOMAIN-SUFFIX,ad-channel.wikawika.xyz
+DOMAIN-SUFFIX,ad-creatives-public.commondatastorage.googleapis.com
 DOMAIN-SUFFIX,ad-delivery.net
 DOMAIN-SUFFIX,ad-display.wikawika.xyz
 DOMAIN-SUFFIX,ad-locus.com
@@ -127,8 +128,8 @@ DOMAIN-SUFFIX,ads.twitter.com
 DOMAIN-SUFFIX,ads.wasu.tv
 DOMAIN-SUFFIX,ads.yahoo.com
 DOMAIN-SUFFIX,ads8.com
+DOMAIN-SUFFIX,adsappier.com
 DOMAIN-SUFFIX,adsco.re
-DOMAIN-SUFFIX,adserver.unityads.unity3d.com
 DOMAIN-SUFFIX,adserver.yahoo.com
 DOMAIN-SUFFIX,adservice.com
 DOMAIN-SUFFIX,adsmogo.org
@@ -171,15 +172,18 @@ DOMAIN-SUFFIX,aoodoo.feng.com
 DOMAIN-SUFFIX,api-deal.kechenggezi.com
 DOMAIN-SUFFIX,api.bz
 DOMAIN-SUFFIX,api.mobula.sdk.duapps.com
+DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,appadhoc.com
 DOMAIN-SUFFIX,appads.com
 DOMAIN-SUFFIX,appboy.com
 DOMAIN-SUFFIX,appdriver.cn
 DOMAIN-SUFFIX,appier.net
+DOMAIN-SUFFIX,appiersig.com
 DOMAIN-SUFFIX,appjiagu.com
 DOMAIN-SUFFIX,applifier.com
 DOMAIN-SUFFIX,applift.com
 DOMAIN-SUFFIX,applovin.com
+DOMAIN-SUFFIX,appodealx.com
 DOMAIN-SUFFIX,appsflyer.com
 DOMAIN-SUFFIX,appuu.cn
 DOMAIN-SUFFIX,apsalar.com
@@ -375,6 +379,7 @@ DOMAIN-SUFFIX,huodonghezi.cn
 DOMAIN-SUFFIX,hut1.ru
 DOMAIN-SUFFIX,hyperpromote.com
 DOMAIN-SUFFIX,i-mobile.co.jp
+DOMAIN-SUFFIX,iads.unity3d.com
 DOMAIN-SUFFIX,ietheivaicai.com
 DOMAIN-SUFFIX,il8r.com
 DOMAIN-SUFFIX,imgapp.yeyou.com
@@ -401,6 +406,7 @@ DOMAIN-SUFFIX,istreamsche.com
 DOMAIN-SUFFIX,its-dori.tumblr.com
 DOMAIN-SUFFIX,jiaeasy.net
 DOMAIN-SUFFIX,jimdo.com
+DOMAIN-SUFFIX,jioads.akamaized.net
 DOMAIN-SUFFIX,jisucn.com
 DOMAIN-SUFFIX,jizzads.com
 DOMAIN-SUFFIX,jmgehn.cn
@@ -427,6 +433,7 @@ DOMAIN-SUFFIX,leadboltads.net
 DOMAIN-SUFFIX,leadboltapps.net
 DOMAIN-SUFFIX,leadboltmobile.net
 DOMAIN-SUFFIX,lenzmx.com
+DOMAIN-SUFFIX,liftoff-creatives.io
 DOMAIN-SUFFIX,liveadvert.com
 DOMAIN-SUFFIX,lm.licenses.adobe.com
 DOMAIN-SUFFIX,lmlicenses.wip4.adobe.com
@@ -468,6 +475,7 @@ DOMAIN-SUFFIX,media.cheshi-img.com
 DOMAIN-SUFFIX,medialytics.com
 DOMAIN-SUFFIX,medialytics.io
 DOMAIN-SUFFIX,mediaplex.com
+DOMAIN-SUFFIX,mediation.goog
 DOMAIN-SUFFIX,meetrics.com
 DOMAIN-SUFFIX,meetrics.net
 DOMAIN-SUFFIX,megajoy.com
@@ -486,6 +494,7 @@ DOMAIN-SUFFIX,mobclix.com
 DOMAIN-SUFFIX,mobfox.com
 DOMAIN-SUFFIX,mobileads.msn.com
 DOMAIN-SUFFIX,mobileadtrading.com
+DOMAIN-SUFFIX,mobilefuse.com
 DOMAIN-SUFFIX,mobilityware.com
 DOMAIN-SUFFIX,mobisage.cn
 DOMAIN-SUFFIX,moebgp.com
@@ -496,6 +505,7 @@ DOMAIN-SUFFIX,mookie1.com
 DOMAIN-SUFFIX,mopub.com
 DOMAIN-SUFFIX,msads.net
 DOMAIN-SUFFIX,msg.71.am
+DOMAIN-SUFFIX,mtgglobals.com
 DOMAIN-SUFFIX,mxpnl.com
 DOMAIN-SUFFIX,mydas.mobi
 DOMAIN-SUFFIX,mynextphone.io
@@ -505,6 +515,7 @@ DOMAIN-SUFFIX,na2m-pr.licenses.adobe.com
 DOMAIN-SUFFIX,nend.net
 DOMAIN-SUFFIX,net.mydays.de
 DOMAIN-SUFFIX,netshelter.net
+DOMAIN-SUFFIX,networksdk.ssacdn.com
 DOMAIN-SUFFIX,news.docer.com
 DOMAIN-SUFFIX,newzgames.com
 DOMAIN-SUFFIX,nexage.com
@@ -517,6 +528,7 @@ DOMAIN-SUFFIX,notifysrv.com
 DOMAIN-SUFFIX,null
 DOMAIN-SUFFIX,nylalobghyhirgh.com
 DOMAIN-SUFFIX,o2omobi.com
+DOMAIN-SUFFIX,ogads-pa.clients6.google.com
 DOMAIN-SUFFIX,omgmta1.qq.com
 DOMAIN-SUFFIX,omtrdc.net
 DOMAIN-SUFFIX,onepush.query.yahoo.com
@@ -529,12 +541,14 @@ DOMAIN-SUFFIX,optmd.com
 DOMAIN-SUFFIX,overture.com
 DOMAIN-SUFFIX,owneriq.net
 DOMAIN-SUFFIX,p.twitter.com
+DOMAIN-SUFFIX,p16-ad.byteoversea.com
 DOMAIN-SUFFIX,p2p.qq.com
 DOMAIN-SUFFIX,p3p.yahoo.com
 DOMAIN-SUFFIX,pagead-tpc.l.google.com
 DOMAIN-SUFFIX,pagead.l.google.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+DOMAIN-SUFFIX,pangolin16.sgsnssdk.com
 DOMAIN-SUFFIX,paopaod.qiyipic.com
 DOMAIN-SUFFIX,partnerads.ysm.yahoo.com
 DOMAIN-SUFFIX,pdl.gionee.com
@@ -552,6 +566,7 @@ DOMAIN-SUFFIX,powerlinks.com
 DOMAIN-SUFFIX,ppio.cloud
 DOMAIN-SUFFIX,pq.stat.ku6.com
 DOMAIN-SUFFIX,practivate.adobe.com
+DOMAIN-SUFFIX,prod.adjoe.zone
 DOMAIN-SUFFIX,propellerads.com
 DOMAIN-SUFFIX,proxy-review.com
 DOMAIN-SUFFIX,proxyway.com
@@ -586,6 +601,7 @@ DOMAIN-SUFFIX,scorecardresearch.com
 DOMAIN-SUFFIX,scribe.twitter.com
 DOMAIN-SUFFIX,scupio.com
 DOMAIN-SUFFIX,sdk.cferw.com
+DOMAIN-SUFFIX,sdkc.vervegroupinc.net
 DOMAIN-SUFFIX,segment.com
 DOMAIN-SUFFIX,serving-sys.com
 DOMAIN-SUFFIX,sezvc.com
@@ -635,6 +651,7 @@ DOMAIN-SUFFIX,thecodeil.com
 DOMAIN-SUFFIX,thoughtleadr.com
 DOMAIN-SUFFIX,tiqcdn.com
 DOMAIN-SUFFIX,tjlog.ps.easou.com
+DOMAIN-SUFFIX,toponadss.com
 DOMAIN-SUFFIX,topvpn.io
 DOMAIN-SUFFIX,touclick.com
 DOMAIN-SUFFIX,trace.qq.com
@@ -660,6 +677,7 @@ DOMAIN-SUFFIX,undefined
 DOMAIN-SUFFIX,unimhk.com
 DOMAIN-SUFFIX,union-wifi.com
 DOMAIN-SUFFIX,union001.com
+DOMAIN-SUFFIX,unityads.unity3d.com
 DOMAIN-SUFFIX,unlitui.com
 DOMAIN-SUFFIX,uri6.com
 DOMAIN-SUFFIX,urls.api.twitter.com
