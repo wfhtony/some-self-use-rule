@@ -8,11 +8,9 @@ DOMAIN,eqlive-eqj128pfeu-live.eq-hls.wselive.stream.ne.jp
 DOMAIN,ssl-cache.stream.ne.jp
 
 # netkeiba
-DOMAIN-KEYWORD,netkeiba
 DOMAIN-SUFFIX,netkeiba.com
 
 # green_ch
-DOMAIN-KEYWORD,greenchannel
 DOMAIN-SUFFIX,greenchannel.jp
 DOMAIN-SUFFIX,gch.jp
 

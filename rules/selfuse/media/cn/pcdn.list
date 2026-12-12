@@ -20,12 +20,6 @@ DOMAIN-SUFFIX,pcdn.xmcdn.com
 DOMAIN-SUFFIX,pcdn.yximgs.com
 DOMAIN-SUFFIX,antpcdn.com
 
-# --- DOMAIN-REGEX（需 Clash.Meta；成本較高，置於最後）---
-DOMAIN-REGEX,^.*pcdn.*biliapi\.net$
-DOMAIN-REGEX,^.*pcdn.*youku\.com$
-DOMAIN-REGEX,^.*p2p.*douyucdn\.cn$
-DOMAIN-REGEX,^.*p2p.*qq\.com$
-
 #bilibili_pcdn
 DOMAIN-SUFFIX,mcdn.bilivideo.com
 DOMAIN,ks-sh-tracker-02.biliapi.net
@@ -39,3 +33,9 @@ IP-CIDR,82.156.104.41/32,no-resolve
 IP-CIDR,139.155.7.96/32,no-resolve
 IP-CIDR6,2402:4e00:1401:cd03:0:9824:892b:3332/128,no-resolve
 IP-CIDR6,2402:4e00:1401:cd03:0:9824:888e:36c2/128,no-resolve
+
+# --- DOMAIN-REGEX（需 Clash.Meta；成本較高，置於最後）---
+DOMAIN-REGEX,^.*pcdn.*biliapi\.net$
+DOMAIN-REGEX,^.*pcdn.*youku\.com$
+DOMAIN-REGEX,^.*p2p.*douyucdn\.cn$
+DOMAIN-REGEX,^.*p2p.*qq\.com$

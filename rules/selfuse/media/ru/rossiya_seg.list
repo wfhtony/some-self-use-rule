@@ -6,9 +6,7 @@ DOMAIN-SUFFIX,ria.ru
 DOMAIN-SUFFIX,smi2.net
 
 #Sputnik
-DOMAIN-KEYWORD,sputniknews
 DOMAIN-KEYWORD,sputnik
-DOMAIN-SUFFIX,sputniknews.com
 DOMAIN-SUFFIX,snanews.de
 #DOMAIN-SUFFIX,sputnik.by
 #DOMAIN-SUFFIX,sputnikportal.rs

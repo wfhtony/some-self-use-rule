@@ -1,4 +1,4 @@
-DOMAIN-KEYWORD,rakuten
+DOMAIN-SUFFIX,rakuten.com
 DOMAIN-SUFFIX,rakuten.co.jp
 DOMAIN-SUFFIX,rakuten.net
 DOMAIN-SUFFIX,rakuten-static.com
@@ -9,7 +9,6 @@ DOMAIN-SUFFIX,rakuten-card.co.jp
 DOMAIN-SUFFIX,rebates.jp
 
 #kobo
-DOMAIN-KEYWORD,kobo
 DOMAIN-SUFFIX,kobo.com
 #DOMAIN-SUFFIX,storeapi.kobo.com
 #DOMAIN-SUFFIX,authorize.kobo.com

@@ -1,6 +1,4 @@
 # Facebook
-DOMAIN-KEYWORD,facebook
-DOMAIN-KEYWORD,fbcdn
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,fb.com
@@ -21,7 +19,6 @@ DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,atmeta.com
 
 # Instagram & Threads
-DOMAIN-KEYWORD,instagram
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,instagr.am
@@ -37,7 +34,6 @@ DOMAIN-SUFFIX,fbmessenger.com
 DOMAIN-SUFFIX,m.me
 
 # WhatsApp
-DOMAIN-KEYWORD,whatsapp
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,whatsapp.biz
