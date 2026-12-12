@@ -1,0 +1,9 @@
+# jra_live
+DOMAIN,eqlive-eqj128pfeu-live.eq-hls.wselive.stream.ne.jp
+DOMAIN,ssl-cache.stream.ne.jp
+
+# green_ch_live / STREAKS (GCH + Hulu JP / TVer OTT streaming)
+DOMAIN-SUFFIX,streaks.jp
+
+# nar_live
+DOMAIN-SUFFIX,keiba-lv-st.jp

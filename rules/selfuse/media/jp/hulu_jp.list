@@ -1,8 +1,7 @@
 # Hulu Japan（本地化取代 ACL4SSR/HuluJapan.list）
-# 註：置於 jra.list（🌏 JPMEDIA-SP）之後，避免 streaks.jp 攔截 variants.streaks.jp
+# 註：streaks.jp 串流媒體網域已統一歸入 jra_live.list（🌏 JPMEDIA-SP）
 DOMAIN-SUFFIX,hulu.jp
 DOMAIN-SUFFIX,happyon.jp
 DOMAIN-SUFFIX,hjholdings.jp
 DOMAIN-SUFFIX,prod.hjholdings.tv
-DOMAIN-SUFFIX,streaks.jp
 DOMAIN-SUFFIX,yb.uncn.jp
