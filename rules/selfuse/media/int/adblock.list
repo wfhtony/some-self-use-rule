@@ -2,10 +2,9 @@
 # 境外（非 CN 段）廣告 / 追蹤 / 挖礦網域
 # 本地整理：ACL4SSR BanAD / BanProgramAD、SukkaW legacy non_ip/reject 等
 # 去重 + 依解析 IP（DoH + china_ip_route）分流；已移除上游水印與 IP-CIDR 規則
-# 規則數：域名 737 / 關鍵字 149
+# 規則數：域名 715 / 關鍵字 125
 
 # --- DOMAIN（精確）---
-DOMAIN,api-js.mixpanel.com
 DOMAIN,api.iterable.com
 DOMAIN,api.segment.io
 DOMAIN,dns.wechat.com
@@ -48,7 +47,6 @@ DOMAIN-SUFFIX,8ox.cn
 DOMAIN-SUFFIX,92x.tumblr.com
 DOMAIN-SUFFIX,95558000.com
 DOMAIN-SUFFIX,99click.com
-DOMAIN-SUFFIX,99youmeng.com
 DOMAIN-SUFFIX,a3p4.net
 DOMAIN-SUFFIX,acs86.com
 DOMAIN-SUFFIX,acsystem.wasu.tv
@@ -69,7 +67,6 @@ DOMAIN-SUFFIX,ad-survey.com
 DOMAIN-SUFFIX,ad.csdn.net
 DOMAIN-SUFFIX,ad.duapps.com
 DOMAIN-SUFFIX,ad.duomi.com
-DOMAIN-SUFFIX,ad.unimhk.com
 DOMAIN-SUFFIX,ad.wretch.cc
 DOMAIN-SUFFIX,ad4game.com
 DOMAIN-SUFFIX,adadapted.com
@@ -101,9 +98,7 @@ DOMAIN-SUFFIX,adlocus.com
 DOMAIN-SUFFIX,adm.ps.easou.com
 DOMAIN-SUFFIX,admaji.com
 DOMAIN-SUFFIX,admarket.mobi
-DOMAIN-SUFFIX,admarvel.com
 DOMAIN-SUFFIX,admedia.com
-DOMAIN-SUFFIX,admob.com
 DOMAIN-SUFFIX,admon.cn
 DOMAIN-SUFFIX,adnxs.com
 DOMAIN-SUFFIX,adnyg.com
@@ -130,9 +125,7 @@ DOMAIN-SUFFIX,ads.yahoo.com
 DOMAIN-SUFFIX,ads8.com
 DOMAIN-SUFFIX,adsappier.com
 DOMAIN-SUFFIX,adsco.re
-DOMAIN-SUFFIX,adserver.yahoo.com
 DOMAIN-SUFFIX,adservice.com
-DOMAIN-SUFFIX,adsmogo.org
 DOMAIN-SUFFIX,adsrvr.org
 DOMAIN-SUFFIX,adss.yahoo.com
 DOMAIN-SUFFIX,adsunflower.com
@@ -159,7 +152,6 @@ DOMAIN-SUFFIX,aishowbger.com
 DOMAIN-SUFFIX,ajapk.com
 DOMAIN-SUFFIX,alipaylog.com
 DOMAIN-SUFFIX,am15.net
-DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,amobee.com
 DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,analytics.query.yahoo.com
@@ -182,9 +174,7 @@ DOMAIN-SUFFIX,appiersig.com
 DOMAIN-SUFFIX,appjiagu.com
 DOMAIN-SUFFIX,applifier.com
 DOMAIN-SUFFIX,applift.com
-DOMAIN-SUFFIX,applovin.com
 DOMAIN-SUFFIX,appodealx.com
-DOMAIN-SUFFIX,appsflyer.com
 DOMAIN-SUFFIX,appuu.cn
 DOMAIN-SUFFIX,apsalar.com
 DOMAIN-SUFFIX,ard.yahoo.co.jp
@@ -291,10 +281,7 @@ DOMAIN-SUFFIX,dkeyn.com
 DOMAIN-SUFFIX,dl-vip.bav.baidu.com
 DOMAIN-SUFFIX,dl-vip.pcfaster.baidu.co.th
 DOMAIN-SUFFIX,dl2.bav.baidu.com
-DOMAIN-SUFFIX,domob.org
 DOMAIN-SUFFIX,dotmore.com.tw
-DOMAIN-SUFFIX,doubleclick.com
-DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,doubleplay-conf-yql.media.yahoo.com
 DOMAIN-SUFFIX,doubleverify.com
 DOMAIN-SUFFIX,doudouguo.com
@@ -343,7 +330,6 @@ DOMAIN-SUFFIX,geo.yahoo.com
 DOMAIN-SUFFIX,geo2.adobe.com
 DOMAIN-SUFFIX,getui.net
 DOMAIN-SUFFIX,gg.jtertp.com
-DOMAIN-SUFFIX,gg.stargame.com
 DOMAIN-SUFFIX,glispa.com
 DOMAIN-SUFFIX,gnar.grammarly.com
 DOMAIN-SUFFIX,go-mpulse
@@ -529,11 +515,9 @@ DOMAIN-SUFFIX,null
 DOMAIN-SUFFIX,nylalobghyhirgh.com
 DOMAIN-SUFFIX,o2omobi.com
 DOMAIN-SUFFIX,ogads-pa.clients6.google.com
-DOMAIN-SUFFIX,omgmta1.qq.com
 DOMAIN-SUFFIX,omtrdc.net
 DOMAIN-SUFFIX,onepush.query.yahoo.com
 DOMAIN-SUFFIX,onetad.com
-DOMAIN-SUFFIX,openx.net
 DOMAIN-SUFFIX,optaim.com
 DOMAIN-SUFFIX,optimix.asia
 DOMAIN-SUFFIX,optimizelyapis.com
@@ -546,11 +530,8 @@ DOMAIN-SUFFIX,p2p.qq.com
 DOMAIN-SUFFIX,p3p.yahoo.com
 DOMAIN-SUFFIX,pagead-tpc.l.google.com
 DOMAIN-SUFFIX,pagead.l.google.com
-DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
-DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
 DOMAIN-SUFFIX,pangolin16.sgsnssdk.com
 DOMAIN-SUFFIX,paopaod.qiyipic.com
-DOMAIN-SUFFIX,partnerads.ysm.yahoo.com
 DOMAIN-SUFFIX,pdl.gionee.com
 DOMAIN-SUFFIX,pgi.com
 DOMAIN-SUFFIX,pica-juicy.picacomic.com
@@ -613,12 +594,10 @@ DOMAIN-SUFFIX,sitetag.us
 DOMAIN-SUFFIX,slackb.com
 DOMAIN-SUFFIX,smaato.com
 DOMAIN-SUFFIX,smaato.net
-DOMAIN-SUFFIX,smartadserver.com
 DOMAIN-SUFFIX,smartmad.com
 DOMAIN-SUFFIX,smartnews-ads.com
 DOMAIN-SUFFIX,somecoding.com
 DOMAIN-SUFFIX,sponsorpay.com
-DOMAIN-SUFFIX,ssl-youtube.2cnt.net
 DOMAIN-SUFFIX,ssp.kssws.ks-cdn.com
 DOMAIN-SUFFIX,stargame.com
 DOMAIN-SUFFIX,startapp.com
@@ -729,7 +708,6 @@ DOMAIN-SUFFIX,ylunion.com
 DOMAIN-SUFFIX,yongyuelm.com
 DOMAIN-SUFFIX,yooli.com
 DOMAIN-SUFFIX,youtube.112.2o7.net
-DOMAIN-SUFFIX,youtube.2cnt.net
 DOMAIN-SUFFIX,yrxmr.com
 DOMAIN-SUFFIX,ysjwj.com
 DOMAIN-SUFFIX,yunjiasu.com
@@ -748,38 +726,25 @@ DOMAIN-SUFFIX,zzy1.quyaoya.com
 # --- DOMAIN-KEYWORD（成本較高，置於最後）---
 DOMAIN-KEYWORD,-ad.wtzw.com
 DOMAIN-KEYWORD,-adnow.com
-DOMAIN-KEYWORD,-adrevenue.appsflyersdk.com
 DOMAIN-KEYWORD,-ads.realmemobile.com
-DOMAIN-KEYWORD,-attr.appsflyersdk.com
 DOMAIN-KEYWORD,-business.vodafone.com
 DOMAIN-KEYWORD,-go.experian.com
-DOMAIN-KEYWORD,-launches.appsflyersdk.com
 DOMAIN-KEYWORD,-logging.nextmedia.com
 DOMAIN-KEYWORD,-logsdk.kwai-pro.com
 DOMAIN-KEYWORD,-mktg.vodafone.com
-DOMAIN-KEYWORD,-pia.appsflyersdk.com
 DOMAIN-KEYWORD,-rtb.gravite.net
 DOMAIN-KEYWORD,-s2s.sensic.net
-DOMAIN-KEYWORD,-skadsdkless.appsflyersdk.com
 DOMAIN-KEYWORD,-spiky.clevertap-prod.com
 DOMAIN-KEYWORD,-ss.checkoutera.com
 DOMAIN-KEYWORD,-txtagstore
 DOMAIN-KEYWORD,-ulog.kwai-pro.com
 DOMAIN-KEYWORD,-ulog.region.kwai-pro.com
 DOMAIN-KEYWORD,-ulogl2.kwai-pro.com
-DOMAIN-KEYWORD,.bitiba.
-DOMAIN-KEYWORD,.estream.
-DOMAIN-KEYWORD,.footlocker.
-DOMAIN-KEYWORD,.freecontent.
 DOMAIN-KEYWORD,.fstsrv
 DOMAIN-KEYWORD,.msadcenter
-DOMAIN-KEYWORD,.net.daraz.
 DOMAIN-KEYWORD,.nimiq.
 DOMAIN-KEYWORD,.sagewwl
 DOMAIN-KEYWORD,.srvqck
-DOMAIN-KEYWORD,.stenaline.
-DOMAIN-KEYWORD,.zoohit.
-DOMAIN-KEYWORD,.zooplus.
 DOMAIN-KEYWORD,a8aspconv.
 DOMAIN-KEYWORD,a8clk.
 DOMAIN-KEYWORD,a8cv.
@@ -788,9 +753,7 @@ DOMAIN-KEYWORD,a8track.
 DOMAIN-KEYWORD,a8trck.
 DOMAIN-KEYWORD,aa-metrics.
 DOMAIN-KEYWORD,adbmetrics.
-DOMAIN-KEYWORD,adbsmetrics.
 DOMAIN-KEYWORD,adebis.
-DOMAIN-KEYWORD,adjust.
 DOMAIN-KEYWORD,adktrack
 DOMAIN-KEYWORD,admarvel
 DOMAIN-KEYWORD,admaster
@@ -823,14 +786,12 @@ DOMAIN-KEYWORD,cmpworker.
 DOMAIN-KEYWORD,cp-home-pl-
 DOMAIN-KEYWORD,dkswshap-
 DOMAIN-KEYWORD,dnserror
-DOMAIN-KEYWORD,dolce-gusto.
 DOMAIN-KEYWORD,domob
 DOMAIN-KEYWORD,doubleclick.
 DOMAIN-KEYWORD,dubester.
 DOMAIN-KEYWORD,duomeng
 DOMAIN-KEYWORD,dwtrack
 DOMAIN-KEYWORD,ebis-tracking.
-DOMAIN-KEYWORD,engage.3m.
 DOMAIN-KEYWORD,fb-business-appeal
 DOMAIN-KEYWORD,fb-community-standards
 DOMAIN-KEYWORD,fb-restriction-appeal
@@ -843,18 +804,15 @@ DOMAIN-KEYWORD,insights-collector.
 DOMAIN-KEYWORD,iqmetrics.
 DOMAIN-KEYWORD,jshosting
 DOMAIN-KEYWORD,load.tracking.
-DOMAIN-KEYWORD,marketing.net
 DOMAIN-KEYWORD,mighbest
 DOMAIN-KEYWORD,nimiqpool
 DOMAIN-KEYWORD,omgmta
-DOMAIN-KEYWORD,omgmtaw
 DOMAIN-KEYWORD,omniture
 DOMAIN-KEYWORD,openx
 DOMAIN-KEYWORD,packetsdk
 DOMAIN-KEYWORD,pangolin-sdk-toutiao
 DOMAIN-KEYWORD,partnerad
 DOMAIN-KEYWORD,pingfore
-DOMAIN-KEYWORD,plausible.
 DOMAIN-KEYWORD,sanalytics.
 DOMAIN-KEYWORD,sanl.footlocker
 DOMAIN-KEYWORD,scookies-adobe.
@@ -862,21 +820,17 @@ DOMAIN-KEYWORD,secmetrics.
 DOMAIN-KEYWORD,secureanalytics.
 DOMAIN-KEYWORD,securemetrics.
 DOMAIN-KEYWORD,securetags.
-DOMAIN-KEYWORD,seniorliving.
 DOMAIN-KEYWORD,smetric.
 DOMAIN-KEYWORD,smetrics.
 DOMAIN-KEYWORD,smetricsadobe.
 DOMAIN-KEYWORD,snalytics.
 DOMAIN-KEYWORD,socdm
-DOMAIN-KEYWORD,somniture.
 DOMAIN-KEYWORD,srepdata.
 DOMAIN-KEYWORD,sunnimiq
 DOMAIN-KEYWORD,supersonicads
 DOMAIN-KEYWORD,telemetry.officeapps.live.com
 DOMAIN-KEYWORD,thetollroads-
-DOMAIN-KEYWORD,tlauncher
 DOMAIN-KEYWORD,track.opentable.
-DOMAIN-KEYWORD,trcka8net.
 DOMAIN-KEYWORD,trkcmb.business.
 DOMAIN-KEYWORD,trkcmb.gbm.
 DOMAIN-KEYWORD,trkcmb.sustainablefinance.

@@ -2,7 +2,7 @@
 # 境內（解析落在 CN 段）廣告 / 追蹤網域
 # 本地整理：ACL4SSR BanAD / BanProgramAD、SukkaW legacy non_ip/reject 等
 # 去重 + 依解析 IP（DoH + china_ip_route）分流；已移除上游水印與 IP-CIDR 規則
-# 規則數：域名 1045 / 關鍵字 18
+# 規則數：域名 1032 / 關鍵字 18
 
 # --- DOMAIN（精確）---
 DOMAIN,adsmind.apdcdn.tc.qq.com
@@ -63,7 +63,6 @@ DOMAIN,livewebbs2pcdn.msstatic.com
 DOMAIN,log.mmstat.com
 DOMAIN,pgdt.gtimg.cn
 DOMAIN,pgdt.gtimg.com
-DOMAIN,pgdt.ugdtimg.com
 DOMAIN,qn-cdnfile1pcdn.msstatic.com
 DOMAIN,resolver.mi.xiaomi.com
 DOMAIN,resolver.msg.xiaomi.net
@@ -249,7 +248,6 @@ DOMAIN-SUFFIX,aty.hd.sohu.com
 DOMAIN-SUFFIX,aty.sohu.com
 DOMAIN-SUFFIX,b.smartvideo.youku.com
 DOMAIN-SUFFIX,baichuan.baidu.com
-DOMAIN-SUFFIX,baidustatic.com
 DOMAIN-SUFFIX,baidutv.baidu.com
 DOMAIN-SUFFIX,baifendian.com
 DOMAIN-SUFFIX,banlv.baidu.com
@@ -281,7 +279,6 @@ DOMAIN-SUFFIX,c.51y5.net
 DOMAIN-SUFFIX,c.autohome.com.cn
 DOMAIN-SUFFIX,c.baidu.cn
 DOMAIN-SUFFIX,c.baidu.com
-DOMAIN-SUFFIX,c.l.qq.com
 DOMAIN-SUFFIX,c.uaa.iqiyi.com
 DOMAIN-SUFFIX,c.yes.youku.com
 DOMAIN-SUFFIX,c.youdao.com
@@ -307,7 +304,6 @@ DOMAIN-SUFFIX,click.cheshi.com
 DOMAIN-SUFFIX,click.dangdang.com
 DOMAIN-SUFFIX,click.ganji.com
 DOMAIN-SUFFIX,click.hd.sohu.com
-DOMAIN-SUFFIX,click.hm.baidu.com
 DOMAIN-SUFFIX,click.hunantv.com
 DOMAIN-SUFFIX,click.qianqian.com
 DOMAIN-SUFFIX,click.tianya.cn
@@ -599,9 +595,6 @@ DOMAIN-SUFFIX,leak.360.cn
 DOMAIN-SUFFIX,leju.sina.com.cn
 DOMAIN-SUFFIX,lianmeng.360.cn
 DOMAIN-SUFFIX,linkeye.ximalaya.com
-DOMAIN-SUFFIX,livep.l.qq.com
-DOMAIN-SUFFIX,lives.l.qq.com
-DOMAIN-SUFFIX,livew.l.qq.com
 DOMAIN-SUFFIX,lm.tv.sohu.com
 DOMAIN-SUFFIX,lnk0.com
 DOMAIN-SUFFIX,lnk8.cn
@@ -717,9 +710,6 @@ DOMAIN-SUFFIX,openrcv.baidu.com
 DOMAIN-SUFFIX,optimix.cn
 DOMAIN-SUFFIX,p-log.ykimg.com
 DOMAIN-SUFFIX,p.kugou.com
-DOMAIN-SUFFIX,p.l.qq.com
-DOMAIN-SUFFIX,p.l.ykimg.com
-DOMAIN-SUFFIX,p.l.youku.com
 DOMAIN-SUFFIX,p.vq6nsu.cn
 DOMAIN-SUFFIX,p0y.cn
 DOMAIN-SUFFIX,p2.hunantv.com
@@ -788,7 +778,6 @@ DOMAIN-SUFFIX,qianclick.baidu.com
 DOMAIN-SUFFIX,qiyou.com
 DOMAIN-SUFFIX,qt002x.corp.youdao.com
 DOMAIN-SUFFIX,r.browser.miui.com
-DOMAIN-SUFFIX,r.l.youku.com
 DOMAIN-SUFFIX,rabbit.meitustat.com
 DOMAIN-SUFFIX,rabbit.tg.meitu.com
 DOMAIN-SUFFIX,rayjump.com
@@ -890,7 +879,6 @@ DOMAIN-SUFFIX,sys.zhangyue.com
 DOMAIN-SUFFIX,t-e.flyme.cn
 DOMAIN-SUFFIX,t-flow.flyme.cn
 DOMAIN-SUFFIX,t.dangdang.com
-DOMAIN-SUFFIX,t.l.qq.com
 DOMAIN-SUFFIX,tajs.qq.com
 DOMAIN-SUFFIX,talkingdata.com
 DOMAIN-SUFFIX,talkingdata.net
@@ -975,7 +963,6 @@ DOMAIN-SUFFIX,utk.baidu.cn
 DOMAIN-SUFFIX,utk.baidu.com
 DOMAIN-SUFFIX,uxip.meizu.com
 DOMAIN-SUFFIX,uyunad.com
-DOMAIN-SUFFIX,v.l.youku.com
 DOMAIN-SUFFIX,val.api.youku.com
 DOMAIN-SUFFIX,vda.17173.com
 DOMAIN-SUFFIX,videopush.baidu.cn
