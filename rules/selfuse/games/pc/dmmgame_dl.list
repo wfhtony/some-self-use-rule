@@ -1,0 +1,3 @@
+# DMM Game Player 客戶端與遊戲本體下載更新（2026-12-23 PC 實測，皆 CNAME 至 CloudFront）
+DOMAIN,dlapp-dmmgameplayer.games.dmm.com
+DOMAIN,cdn-gameplayer.games.dmm.com

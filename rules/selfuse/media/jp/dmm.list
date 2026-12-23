@@ -1,6 +1,13 @@
 DOMAIN-SUFFIX,dmm.com
 DOMAIN-SUFFIX,dmm-extension.com
 DOMAIN-SUFFIX,dmm.hk
+DOMAIN-SUFFIX,dmm.jp
+DOMAIN-SUFFIX,dmmgames.com
+DOMAIN-SUFFIX,dmmgames.co.jp
+DOMAIN-SUFFIX,exnoa.com
+DOMAIN-SUFFIX,navismithapis.com
+DOMAIN-SUFFIX,navismithapis-cdn.com
+# DMM Game Player 下載域（dlapp-dmmgameplayer.games.dmm.com、cdn-gameplayer.games.dmm.com）已拆至 🎮 Game Download：rules/selfuse/games/pc/dmmgame_dl.list
 
 #FANZA
 DOMAIN-SUFFIX,dmm.co.jp
