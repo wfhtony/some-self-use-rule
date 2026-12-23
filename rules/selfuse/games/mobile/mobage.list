@@ -3,7 +3,11 @@ DOMAIN-SUFFIX,mobage.jp
 
 # gbf
 DOMAIN-SUFFIX,granbluefantasy.jp
+DOMAIN-SUFFIX,granbluefantasy.com
 DOMAIN-SUFFIX,prd-game-a-gbf.akamaized.net
-DOMAIN-SUFFIX,prd-game-a1-gbf.akamaized.net
-DOMAIN-SUFFIX,prd-game-a2-gbf.akamaized.net
-DOMAIN-SUFFIX,prd-game-a3-gbf.akamaized.net
+DOMAIN-SUFFIX,prd-game-a-granbluefantasy.akamaized.net
+# 2026-12-23 DoH 確認 NXDOMAIN，保留備查：
+#DOMAIN-SUFFIX,prd-game-a1-gbf.akamaized.net
+#DOMAIN-SUFFIX,prd-game-a2-gbf.akamaized.net
+#DOMAIN-SUFFIX,prd-game-a3-gbf.akamaized.net
+# 網頁字體 CDN（無須走日本線路，僅供備查）：fonts.fontplus.dev
