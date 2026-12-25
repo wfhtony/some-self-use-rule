@@ -20,6 +20,7 @@ DOMAIN,a1671.dscb.akamai.net
 # 還有，storage-app有原生IP檢測，而storage-game則貌似沒有...
 DOMAIN,prd-storage-app-umamusume.akamaized.net
 DOMAIN,prd-storage-game-umamusume.akamaized.net
+DOMAIN,prd-info-umamusume.akamaized.net
 
 # 已廢棄
 #DOMAIN,prd-storage-umamusume.akamaized.net
