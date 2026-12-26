@@ -1,2 +1,4 @@
-# Apple Music QUIC（放行交由 🍎 Apple Services 代理接管，須置於 quic_global.list 之前）
+# Apple Music QUIC（交由 🍎 Apple Services 代理接管，須置於 quic_cn.list 與 quic_global.list 之前）
 AND,((DOMAIN-SUFFIX,music.apple.com),(NETWORK,UDP),(DST-PORT,443))
+AND,((DOMAIN-SUFFIX,media.apple.com),(NETWORK,UDP),(DST-PORT,443))
+AND,((DOMAIN-SUFFIX,mzstatic.com),(NETWORK,UDP),(DST-PORT,443))
